@@ -1,0 +1,29 @@
+{
+  "name": "copernicus-web",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.22.0",
+    "pnpm": ">=12"
+  },
+  "packageManager": "pnpm@12.14.0",
+  "scripts": {
+    "build": "turbo run build",
+    "format": "oxfmt --ignore-path .gitignore .",
+    "format:check": "oxfmt --check --ignore-path .gitignore .",
+    "dev": "turbo run dev",
+    "start": "turbo run start",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "test": "turbo run test",
+    "check": "pnpm format:check && turbo run typecheck lint test build"
+  },
+  "devDependencies": {
+    "eslint-plugin-turbo": "^2.11.2",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "turbo": "^2.11.2"
+  }
+}

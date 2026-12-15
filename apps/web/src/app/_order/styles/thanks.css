@@ -1,0 +1,64 @@
+.cheers {
+  width: min(84vw, 97svh, 1170px);
+  aspect-ratio: 900/440;
+  container-type: inline-size;
+}
+.cheers-type {
+  font-size: 23cqw;
+}
+.cheers-beer {
+  top: -5%;
+  height: 112%;
+}
+.thanks-note {
+  margin-top: clamp(30px, 5vh, 80px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cheers-beer {
+    animation: toast 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+    transform-origin: 50% 88%;
+  }
+  .cheers-star {
+    animation: twinkle 0.6s 0.35s ease-out both;
+  }
+  .cheers-planet {
+    cx: 0;
+    cy: 0;
+    offset-path: path('M22 210 A428 118 0 0 0 878 210');
+    animation: planet-slide 4s ease-out both;
+  }
+}
+@keyframes toast {
+  from {
+    opacity: 0;
+    transform: translateY(12%) rotate(-12deg) scale(0.75);
+  }
+  65% {
+    transform: rotate(3deg) scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes twinkle {
+  from {
+    scale: 0;
+    rotate: -45deg;
+  }
+  70% {
+    scale: 1.35;
+  }
+  to {
+    scale: 1;
+    rotate: 0deg;
+  }
+}
+@keyframes planet-slide {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 78%;
+  }
+}

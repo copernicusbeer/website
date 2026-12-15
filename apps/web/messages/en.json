@@ -1,0 +1,496 @@
+{
+  "Metadata": {
+    "title": "Copernicus Beer · One beer brand, {count} owners",
+    "description": "Can beer change the world? Discover our beers, who makes the decisions and the 24 ideas and questions on our label.",
+    "about": "Discover how the owners of Copernicus Beer share the brand and recipe, brew locally and make decisions together.",
+    "venues": "Find Copernicus Beer in Amsterdam, Arnhem and Winterswijk. Explore the map for bars, beer shops and directions.",
+    "owner": "QR {number}"
+  },
+  "Scene": {
+    "skip": "Skip to content",
+    "bottle": "A chilled amber bottle of Copernicus IPA with a red crown cap and a white QR label",
+    "spin": "Rotate bottle"
+  },
+  "Navigation": {
+    "home": "Copernicus Beer home",
+    "languageName": "Nederlands",
+    "menu": "Menu",
+    "about": "About us",
+    "label": "The label",
+    "main": "Main navigation",
+    "manifest": "Read our manifesto",
+    "contributions": "Explore all 24 contributions"
+  },
+  "Hero": {
+    "brand": "One beer brand.",
+    "owners": "{count} owners.",
+    "beer": "IPA · 33 cl · 5.5%"
+  },
+  "Chapters": {
+    "story": {
+      "eyebrow": "01 / Our story",
+      "heading": "Can beer",
+      "continuation": "change the world?",
+      "intro": "Every euro you spend is a choice. Even when you order a beer. But who decides where that euro goes?",
+      "body": "In Amsterdam we had an idea. What if we shared a beer brand and made those decisions together?"
+    },
+    "collective": {
+      "eyebrow": "02 / The owners",
+      "heading": "Who decides",
+      "continuation": "what we brew?",
+      "intro": "We share the brand and the recipe. Any of us can take that recipe to a local brewer and make a batch. We can also brew together.",
+      "body": "What goes on the label? What should a bottle cost? Where do the proceeds go? We decide together."
+    },
+    "ipa": {
+      "eyebrow": "03 / Our beer",
+      "heading": "Meet",
+      "continuation": "our IPA.",
+      "specification": "Copernicus IPA · 33 cl · 5.5% vol.",
+      "intro": "Our IPA is pale with a floral aroma and a gentle bitterness.",
+      "action": "Explore all beers",
+      "body": "Bottle or can? We use the same recipe for both."
+    },
+    "label": {
+      "eyebrow": "04 / The label",
+      "heading": "What shall",
+      "continuation": "we talk about?",
+      "intro": "Our label has 24 QR codes. Scan a QR code for an owner’s take on money, power or working together.",
+      "body": "Would you see your favourite beer brand differently if you owned a piece of it?"
+    },
+    "manifest": {
+      "eyebrow": "05 / Our manifesto",
+      "heading": "Who owns",
+      "continuation": "the world?",
+      "intro": "What happens when more people share ownership? Can we spread money and power more fairly that way?",
+      "body": "We’re starting small. With a beer."
+    }
+  },
+  "Drink": {
+    "invitation": "Let’s drink to this."
+  },
+  "Footer": {
+    "top": "Back to top",
+    "email": "Email",
+    "adults": "This website is for people aged 18 and over.",
+    "explore": "Explore",
+    "community": "Copernicus",
+    "qr": "The 24 contributions",
+    "language": "Choose a language",
+    "how": "How it works",
+    "info": "Information"
+  },
+  "Beers": {
+    "title": "Our beers",
+    "summary": "Explore our IPA in bottles and cans, our 0.0 and our anniversary beer, Devil’s Share.",
+    "ipa": "We use the same recipe for bottles and cans",
+    "taste": "Our IPA is pale with a floral aroma and a gentle bitterness.",
+    "reviews": "Untappd",
+    "image": "Copernicus IPA in an amber bottle and a white can",
+    "zero": "We brewed our 0.0 at Wentersch in Winterswijk. We used barley, wheat and oats, the same three grains as in our IPA.",
+    "special": "We aged our anniversary barley wine in the same oak cask that held The Devil’s Share Genesis, a 14-year-old Linkwood single malt. We filled just 666 bottles.",
+    "source": "Tasting note from",
+    "bottle": "Bottle",
+    "strength": "5.5% vol.",
+    "zeroStrength": "Less than 0.5% vol. · 33 cl",
+    "specialStrength": "10% vol. · 33 cl",
+    "specialIngredients": "Water, <grain>barley malt</grain>, hops and yeast. Contains gluten.",
+    "details": "Ingredients and allergens",
+    "ingredients": "Water, <grain>barley</grain>, <grain>wheat</grain>, <grain>oats</grain>, hops and yeast. Contains gluten.",
+    "zeroImage": "Copernicus 0.0 bottle with a blue cap and a pale blue label",
+    "specialImage": "Copernicus × The Devil’s Share bottle with a red and gold label"
+  },
+  "Age": {
+    "headline": "18 trips",
+    "sun": "around the sun?",
+    "intro": "This website is for visitors aged 18 and over. What year were you born?",
+    "year": "Birth year",
+    "placeholder": "YYYY",
+    "day": "Day",
+    "month": "Month",
+    "exact": "Please enter your day and month of birth too.",
+    "invalidYear": "Enter a valid four-digit birth year.",
+    "invalidDate": "Enter a valid day and month.",
+    "privacy": "We only remember a passed check for 30 days.",
+    "wait": "See you",
+    "later": "later.",
+    "blocked": "You can visit this site from your 18th birthday.",
+    "continue": "Continue",
+    "js": "Enable JavaScript to confirm your age."
+  },
+  "Lost": {
+    "title": "Lost in orbit?",
+    "text": "We couldn’t find this page. Head home to explore our beers and read our story."
+  },
+  "Pages": {
+    "venues": {
+      "label": "Netherlands",
+      "title": "Where to drink",
+      "intro": "Select a town to zoom in.",
+      "action": "Directions",
+      "back": "Netherlands",
+      "zoom": "Explore {city}",
+      "count": "{count, plural, one {# venue} other {# venues}}",
+      "local": "{city} · {count, plural, one {# venue} other {# venues}}",
+      "join": "Want to serve Copernicus?"
+    },
+    "order": {
+      "label": "Orders and pickup",
+      "title": "Order",
+      "intro": "Choose your beer and pickup location. The seller will email you to confirm what’s in stock and how to pay."
+    },
+    "privacy": {
+      "label": "Copernicus Beer",
+      "title": "Privacy",
+      "intro": "Your birth date stays in your browser. We only save a successful age check in a cookie for 30 days.",
+      "sections": [
+        {
+          "heading": "When you contact us",
+          "text": "Our shared inbox receives your name, email address and message. We use them to answer your question. Please leave out ID documents and payment details."
+        },
+        {
+          "heading": "When you request beer",
+          "text": "We share your contact details, beer selection, pickup location and comments with the seller handling your request. They use these details to arrange payment and pickup and handle questions about your purchase."
+        },
+        {
+          "heading": "Your details",
+          "text": "Use the contact form to ask what information we have about you or to request a correction or deletion. For information the seller keeps about your purchase, you can also contact that person directly."
+        }
+      ]
+    },
+    "contact": {
+      "label": "Copernicus Beer",
+      "title": "Contact",
+      "intro": "Want to serve Copernicus or ask us about our beer? Send us a message."
+    },
+    "qr": {
+      "label": "Copernicus Beer",
+      "title": "24 codes. 24 perspectives.",
+      "intro": "The owners of Copernicus share the label. Each QR code opens a question, a quote or an idea to discuss over a beer."
+    },
+    "about": {
+      "title": "About us"
+    },
+    "terms": {
+      "label": "Copernicus Beer",
+      "title": "Terms of service",
+      "intro": "Copernicus Beer is the name we share. Each seller sells beer in their own name.",
+      "sections": [
+        {
+          "heading": "Who sells you the beer?",
+          "text": "Your request goes to our shared inbox. Before you agree to buy, the seller will give you their name and contact details and tell you whether they are acting as a trader or a private seller. You make the purchase agreement with that person."
+        },
+        {
+          "heading": "When do you commit?",
+          "text": "The form sends a request. You can change or withdraw it without charge before you agree to buy. The seller checks stock and confirms the beer, quantity, total including any deposit, payment method and pickup arrangements by email. You only buy once you and the seller agree."
+        },
+        {
+          "heading": "Who can pick up the beer?",
+          "text": "You must be 18 or older to order and pick up the beer. Bring valid ID to the agreed pickup location in Amsterdam or Winterswijk. The seller checks your age before handing over alcohol. The age check on this site cannot replace that check."
+        },
+        {
+          "heading": "Questions about a purchase?",
+          "text": "Reply to the seller’s email. If you can’t reach them, use our contact form and include the pickup location and date. We can help you get in touch. These terms leave your statutory rights intact."
+        }
+      ]
+    },
+    "refunds": {
+      "label": "Copernicus Beer",
+      "title": "Refund policy",
+      "intro": "Changed your mind or picked up the wrong beer? Reply to the seller’s email.",
+      "sections": [
+        {
+          "heading": "Before you agree to buy",
+          "text": "You can cancel a request free of charge. If you haven’t heard from a seller yet, use our contact form with the name and email address you used for your request."
+        },
+        {
+          "heading": "After you agree",
+          "text": "For a private sale, ask the seller what returns they accept. If you buy as a consumer from a trader at a distance, you usually have 14 days from the day after you receive the beer to cancel without giving a reason. Picking up the beer yourself does not by itself rule out that right."
+        },
+        {
+          "heading": "How to return beer",
+          "text": "Tell the seller clearly which purchase you want to cancel. Ask for the return address or agree on a handover. If the statutory cooling-off period applies, return the beer within 14 days of cancelling. You only pay return postage if the seller told you so before purchase."
+        },
+        {
+          "heading": "When do you get a refund?",
+          "text": "For a statutory cancellation of the whole purchase, the seller refunds the full amount, including any standard delivery costs, within 14 days of your notice. They can wait until they receive the beer or proof you sent it back, whichever comes first."
+        },
+        {
+          "heading": "Damaged or incorrect beer",
+          "text": "Tell the seller what went wrong. A photo and the batch number on the label can help. You can report a problem even after the cooling-off period. The seller will discuss a replacement or refund with you."
+        }
+      ]
+    },
+    "cookies": {
+      "label": "Copernicus Beer",
+      "title": "Cookie statement",
+      "intro": "We use functional cookies for the age check and your language preference. We don’t use advertising or analytics cookies.",
+      "sections": [
+        {
+          "heading": "What do we save?",
+          "text": "Your browser checks your age on your device. If you pass, it saves copernicus.age with the value “allowed” for 30 days. Both language versions use the same cookie. We never save your date of birth."
+        },
+        {
+          "heading": "Made a mistake?",
+          "text": "An invalid date or an under-18 result leaves no cookie. Refresh the page to enter your details again. The cookie cannot verify your identity at pickup."
+        },
+        {
+          "heading": "Which language will you see?",
+          "text": "When you open a link without a language code, such as a QR link on the label, we use your preference or your browser language. The copernicus.locale cookie remembers your choice (nl or en) for up to one year."
+        },
+        {
+          "heading": "How to clear it",
+          "text": "Delete this site’s cookies in your browser settings, then reload the page. If you block cookies, the age check may appear again on each page. Other websites you visit through our links have their own cookie policies."
+        }
+      ]
+    }
+  },
+  "About": {
+    "question": "Why",
+    "subject": "Copernicus?",
+    "lead": "Copernicus showed how the Earth revolves around the sun. In Amsterdam we started wondering why a beer brand should revolve around one owner.",
+    "origin": "Who gets a seat at the table?",
+    "holders": "We share the brand and the recipe. We split ownership into {count} digital tokens called NFTs. Anyone who holds one can make proposals and help decide what we do.",
+    "why": "Together we form a DAO, a group that governs itself. How much of the proceeds should go into our next batch? That’s for us to decide together.",
+    "principle": "From idea to beer",
+    "proposal": "An owner has an idea",
+    "propose": "Say you want to brew our IPA in your own town. Which local brewer would you ask?",
+    "decision": "We decide together",
+    "decide": "When we brew together, we choose the brewer, set the price and design the label.",
+    "brewing": "We brew locally",
+    "solo": "Each owner can also take our recipe and label to a local brewer and start a batch independently.",
+    "progress": "Total across {batch} batches",
+    "total": "litres of beer in total",
+    "milestone": "Our first batch was 20 litres. We’ve brewed {litres, number} litres across {batch} batches.",
+    "brew": "One more",
+    "recipe": "taste.",
+    "batch": "Our first batch was just 20 litres. We asked a brewery to make the second batch. The IPA sold out in a few weeks.",
+    "can": "For batch five we tried something new. How would the same IPA taste from a can instead of a bottle?",
+    "today": "For our anniversary we made a barrel-aged barley wine with The Devil’s Share. For batch twelve we brewed our 0.0.",
+    "network": "What’s on your mind?",
+    "codes": "Our label carries 24 QR codes. Each one opens a question, a quote or an idea from one of the owners.",
+    "example": "Try this one at the table. If you owned a piece of your favourite brand, which decisions would you want a say in?"
+  },
+  "Photos": {
+    "group": "The group gathered around a table with boxes of Copernicus on the terrace.",
+    "tasting": "Tasting a glass of beer beside a tank marked Copernicus.",
+    "qr": "Rows of QR codes on the labels of Copernicus bottles.",
+    "venues": "Two people talking over bottles of Copernicus at a café table.",
+    "order": "Copernicus IPA cans and a bottle side by side on a table."
+  },
+  "OwnerQuestions": {
+    "1": {
+      "title": "Every euro counts",
+      "question": "What if drinking beer could change the world? Every euro you spend is a choice. At Copernicus we want to find out how we can share money and power more fairly.",
+      "prompt": "If you could split the proceeds from this beer, who would get what share?"
+    },
+    "2": {
+      "title": "Value or greed",
+      "question": "Is crypto about growing value or exploring greed?",
+      "prompt": "What would you use crypto for if you could never make a profit from it?"
+    },
+    "3": {
+      "title": "Earth and sun",
+      "question": "Name one reason why the new paradigm of decentralization is as mind blowing as the discovery of Copernicus that the earth revolves around the sun instead of the other way around.",
+      "prompt": "What would change in your neighbourhood if residents could allocate the budget themselves?"
+    },
+    "4": {
+      "title": "Who owns Big Tech?",
+      "question": "What would change if big tech companies belonged to the commons?",
+      "prompt": "If the people using your favourite app took over tomorrow, which rule would go first?"
+    },
+    "5": {
+      "title": "Your favorite brand",
+      "question": "If you could own a fraction of your favorite brand and have a vote in its major decisions, would that make that brand even more special for you?",
+      "prompt": "If you could change one thing about this beer, what would you propose?"
+    },
+    "6": {
+      "title": "Beer and change",
+      "question": "What if drinking beer could change the world? Every euro you spend is a choice. At Copernicus we want to find out how we can share money and power more fairly.",
+      "prompt": "When did you last buy something because you agreed with the people who made it?"
+    },
+    "7": {
+      "title": "Progress",
+      "question": "The greatest advances of civilization, whether in architecture or painting, in science and literature, in industry or agriculture, have never come from centralized government.",
+      "prompt": "Which invention do you think would never have existed without government support?",
+      "credit": "Milton Friedman"
+    },
+    "8": {
+      "title": "Energy and power",
+      "question": "There already exists the electronic capability for the tracking of individual behavior by centralized networks of surveillance and record-keeping computers. It is highly probable that the conversion to nuclear energy production will provide precisely those basic material conditions most appropriate for using the power of the computer to establish a new and enduring form of despotism. Only by decentralizing our basic mode of energy production - by breaking the cartels that monopolize the present system of energy production and by creating new decentralized forms of energy technology - can we restore the ecological and cultural configuration that led to the emergence of political democracy in Europe.",
+      "prompt": "If your street generated its own power, who would get the surplus?",
+      "credit": "Marvin Harris"
+    },
+    "9": {
+      "title": "Power and machines",
+      "question": "We are watching the automation and democratization of everything happen in real time. People throw around fancy terms, but it is really simple. Automation and democratization.",
+      "prompt": "Which decision would you gladly hand over to a machine? Which would you keep?"
+    },
+    "10": {
+      "title": "Ownership on the web",
+      "question": "A new cultural mindset around ownership is colliding with new technology. We’re on the precipice of the third era of the web.",
+      "prompt": "What would you lose if you closed your account tomorrow?",
+      "credit": "@kiara_bellido"
+    },
+    "11": {
+      "title": "Doubt and confidence",
+      "question": "The problem with this world is that the smart people are full of doubt and the dumbest have the most confidence",
+      "prompt": "When did someone at this table last change your mind?",
+      "credit": "Charles Bukowski"
+    },
+    "12": {
+      "title": "Competition or contribution",
+      "question": "web2: incentivize competition web3: incentivize contribution",
+      "prompt": "Who deserves more credit in your neighbourhood? What do they contribute?",
+      "credit": "@jackbutcher"
+    },
+    "13": {
+      "title": "A third entry",
+      "question": "Double entry accounting led to Industrial Revolution. Consensus was centralized, hierarchical structures were superior for value creation. Triple entry accounting set stage for Decentralized World. Consensus will be decentralized, open systems are superior for value creation.",
+      "prompt": "If everyone remembered a different total for tonight’s bill, whose record would you trust?",
+      "credit": "@APompliano",
+      "context": "Imagine a brewery and a bar keeping separate books. The third entry is a digitally signed record of the delivery that both can check."
+    },
+    "14": {
+      "title": "City or theme park",
+      "question": "Economies that grow organically, bottom-up end up looking like cities. Economies owned by a single company with top-down control end up looking like theme parks. A single company can never match the creativity of a thriving ecosystem.",
+      "prompt": "What would disappear from your city if one company ran the whole place?",
+      "credit": "@cdixon"
+    },
+    "15": {
+      "title": "From the top down",
+      "question": "the old world (hierarchies) versus the new world (networks)",
+      "prompt": "When would you rather decide together, and when should one person make the call?"
+    },
+    "16": {
+      "title": "Who gets a vote?",
+      "question": "This contribution raised a question about three large asset managers. BlackRock, State Street and Vanguard invest money for others. How much influence over companies does that put in a few hands?",
+      "prompt": "If a fund invests your money, who should vote on your behalf?"
+    },
+    "17": {
+      "title": "Beer and identity",
+      "question": "Drinking beer makes one's identity pleasantly fade away.",
+      "prompt": "What might you learn about someone if you went a whole evening without asking about work?"
+    },
+    "18": {
+      "title": "Old habits",
+      "question": "If you always do what you always did, you will always get what you always got.",
+      "prompt": "Which habit would you ditch on the next brew day?"
+    },
+    "19": {
+      "title": "After Google",
+      "question": "What comes after Google and other now-monolithic internet services? One answer could be in the so-called “decentralized internet”. A loose grouping of services and protocols, its aim is to redistribute online power to users and provide the possibility for collectivized ownership and censorship resistance. Though still in the early stages of its development, the ideas being developed in this direction could change the way we experience the internet in a way similar to the jump from web 1.0 to 2.0.",
+      "prompt": "How would you pay for a search engine owned by its users?"
+    },
+    "20": {
+      "title": "Your own data",
+      "question": "The decentralised web, or DWeb, could be a chance to take control of our data back from the big tech firms. So how does it work and when will it be here?",
+      "prompt": "Which information would you ask a company to give back to you tomorrow?"
+    },
+    "21": {
+      "title": "Where do I sign up?",
+      "question": "I’m convinced about the decentralised web – where do I sign up?",
+      "prompt": "If you had a seat at the Copernicus table tomorrow, what would you propose first?",
+      "context": "There’s no central sign-up page. Each project has its own way of organising things. If you’re curious about Copernicus, send us your idea."
+    },
+    "22": {
+      "title": "Beyond banks",
+      "question": "Imagine borrowing or lending money without going through a bank. That’s one of the ideas behind decentralised finance, also called DeFi.",
+      "prompt": "Would you lend a friend money on a handshake?"
+    },
+    "23": {
+      "title": "Introducing Web3",
+      "question": "One idea behind Web3 is that the people who use an online service can own it together. How would that work for a beer brand?",
+      "prompt": "Who pays if the next batch costs more than planned?",
+      "context": "At Copernicus we share the brand and recipe. A public digital record called a blockchain shows when a token of ownership (an NFT) changes hands. But if the brewer raises the price, we still have to decide together. Do we put in more money ourselves or charge more for the beer?"
+    },
+    "24": {
+      "title": "A flock of starlings",
+      "question": "In the animal world there are several beautiful examples of interconnectedness, but none more striking than watching a flock of many thousands of little birds called starlings fly together, forming one clearly visible whole, as if they are part of one larger consciousness.",
+      "prompt": "When did you last pull something off together without anyone taking charge?"
+    }
+  },
+  "Owners": {
+    "all": "All contributions",
+    "next": "Next contribution",
+    "chain": "View NFT on Etherscan",
+    "previous": "Previous contribution",
+    "rotateLeft": "Rotate left",
+    "rotateRight": "Rotate right",
+    "hint": "Drag to rotate · Tap a QR code",
+    "minted": "Issued",
+    "received": "Transferred",
+    "history": "Ownership and NFT history",
+    "how": "How does ownership work?",
+    "explanation": "Each QR code corresponds to a digital record of ownership called an NFT. The 24 owners share the brand and the recipe. Each owner can ask a brewer to make a batch and propose changes to the price, label or distribution.",
+    "explanationLabel": "Each owner has space on the label for a contribution. Open a contribution to see when the corresponding NFT changed hands.",
+    "random": "Another question",
+    "share": "Share this question",
+    "copied": "Link copied",
+    "copy": "Copy this link",
+    "contact": "Join the conversation"
+  },
+  "Order": {
+    "beer": "Choose your beer",
+    "details": "Your details",
+    "bottles": "24 bottles",
+    "cans": "24 cans",
+    "single": "1 bottle",
+    "less": "Decrease",
+    "more": "Increase",
+    "pickup": "Pick up in",
+    "comments": "Comments (optional)",
+    "adult": "I’m 18 or older.",
+    "submit": "Send order request",
+    "empty": "Choose how much beer you want to order.",
+    "invalid": "Check your details and quantities.",
+    "error": "We couldn’t send your request. Try again later or email us.",
+    "success": "Thanks for your request!",
+    "followup": "The seller will email you to confirm which beers are in stock, how to pay and when to pick them up.",
+    "total": "Total",
+    "deposit": "Deposit",
+    "subtotal": "Beer",
+    "collect": "Pickup in {town}",
+    "pickupInfo": "You decide whether to buy after the seller emails you about payment and pickup. Bring your ID when you pick up your beer."
+  },
+  "Contact": {
+    "title": "Contact",
+    "intro": "Want to serve Copernicus or ask us about our beer? Send us a message.",
+    "message": "Message",
+    "submit": "Send message",
+    "success": "Thank you!",
+    "body": "Your message is on its way. We’ll reply by email.",
+    "invalid": "Check your name, email address and message.",
+    "error": "We couldn’t send your message. Try again later or email us.",
+    "event": "Copernicus at your event?",
+    "eventBody": "For a special order, we can temporarily link a QR code on the label to your programme or a message for your guests.",
+    "eventAction": "Tell us about your event"
+  },
+  "Manifest": {
+    "title": "Our manifesto",
+    "description": "Why we share the Copernicus Beer brand and recipe, make decisions together and put 24 conversation starters on the label.",
+    "question": "What if drinking beer could make the world a better place?",
+    "toast": "Huzzah! Let’s drink to this.",
+    "lead": "Every euro you spend is a choice. That choice helps shape the world around you, even when you order a beer.",
+    "aim": "With Copernicus Beer we want to help build a world where money and power are shared more fairly. Too often the profits go to a fortunate few. We want to make fair agreements so that everyone who does the work shares in the rewards.",
+    "aside": "And in the meantime, we’ll make sure there’s enough beer for everyone.",
+    "why": "Why decentralisation?",
+    "wealth": "You only have to open a newspaper to see how unevenly the world’s wealth is distributed. When ownership is concentrated in a few hands, power tends to follow. People outside that small circle have less and less say in decisions that affect their lives.",
+    "privacy": "That leaves us with less freedom to make our own choices. Take privacy. How much control do you really have when a handful of companies decide what happens to your personal information?",
+    "tech": "New technology makes it easier to share ownership among many people and keep track of who gets a say. That’s what decentralisation means to us. The technology is still young, but it’s ready for us to try. The more people experiment with it, the faster we learn from one another.",
+    "beer": "So why beer?",
+    "friends": "Because when you find a really good beer, you want your friends to try it. And once you’re sitting around a table together, you can have a good conversation about who owns what’s on the table.",
+    "network": "We call this expanding the beer‑2‑beer network.",
+    "label": "That’s why there are 24 QR codes on our label. Behind each one is a question or an idea to get you talking about money, power or what people can do together.",
+    "practice": "We’re trying it ourselves.",
+    "share": "We share ownership of Copernicus Beer with a community of beer drinkers curious about decentralisation. The brand and the recipe belong to us together. Any of us can take that recipe to a local brewer. That way, the same beer can be brewed in different places.",
+    "decide": "Every owner can make a proposal. What should we brew, when, where and how much? How do we raise the money for the next batch? What should the label look like? How do we get the beer to your local bar and what should it cost?",
+    "end": "We decide all of that together. And now that we’re sitting around the same table, we’d love to hear what you think."
+  },
+  "Form": {
+    "name": "Name",
+    "email": "Email address",
+    "pending": "Sending…",
+    "preview": "This is a local preview. No email was sent.",
+    "home": "Back to home"
+  }
+}

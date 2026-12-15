@@ -1,2 +1,13 @@
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.env*
 .DS_Store
-.vercel
+.vercel/
+coverage/
+*.log
+.pnpm-store/
+!apps/web/.env.example

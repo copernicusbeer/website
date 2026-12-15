@@ -1,0 +1,37 @@
+.mail-orbit {
+  width: min(90%, 420px);
+}
+.mail-orbit .letter {
+  transform: translate(432px, 215.6px);
+}
+.message-sent .mail-orbit {
+  width: min(78vw, 52svh, 500px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (offset-path: path('M0 0 L10 0')) {
+    .mail-orbit .letter {
+      transform: none;
+      offset-path: path('M432 215.6 A240 76 0 1 0 48 124.4 A240 76 0 1 0 432 215.6 Z');
+      offset-rotate: 0deg;
+      animation: float-letter 3s ease-in-out infinite alternate;
+    }
+    .message-sent .letter {
+      animation: send-letter 1.65s cubic-bezier(0.44, 0.02, 0.2, 1) both;
+    }
+  }
+}
+@keyframes float-letter {
+  to {
+    offset-distance: 1.5%;
+    transform: rotate(6deg);
+  }
+}
+@keyframes send-letter {
+  50% {
+    transform: rotate(-180deg) scale(0.55);
+  }
+  to {
+    offset-distance: 100%;
+    transform: rotate(-360deg);
+  }
+}

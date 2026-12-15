@@ -1,0 +1,196 @@
+.explorer {
+  grid-template-columns: 49% 44%;
+}
+.explorer-stage {
+  top: 15svh;
+  width: min(100%, 68svh);
+}
+.label-window[data-ready='false'] {
+  background: center/cover url(/images/bottle-labels.webp);
+}
+.label-window canvas {
+  position: absolute;
+  pointer-events: none;
+}
+.label-window a {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 4px;
+}
+.label-window a:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.explorer:has(#codes) .label-window[data-ready='true'] {
+  cursor: grab;
+  user-select: none;
+}
+.label-window a {
+  cursor: pointer;
+  -webkit-user-drag: none;
+}
+.explorer .label-window[data-dragging='true'],
+.label-window[data-dragging='true'] a {
+  cursor: grabbing !important;
+}
+.label-tools {
+  margin-top: 18px;
+}
+.label-tools button {
+  top: calc(var(--diameter) / 2);
+  translate: 0 -50%;
+}
+.label-tools button:first-child {
+  left: 6%;
+}
+.label-tools button:last-child {
+  right: 6%;
+}
+.label-tools button:is(:hover, :focus-visible) {
+  color: var(--stock);
+  background: var(--ink);
+}
+.label-tools button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.label-tools a {
+  font-size: clamp(18px, 1.55vw, 26px);
+  font-weight: 750;
+}
+.label-tools a span {
+  font: 500 0.78em var(--font-mono);
+}
+.label-tools small {
+  margin-top: 5px;
+}
+.label-tools a:hover svg {
+  color: var(--cap);
+  transform: translateX(3px);
+}
+.explorer-stage {
+  --diameter: min(37.84vw, 68svh, 719px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .label-tools button,
+  .label-tools a svg,
+  .owner-row small,
+  .owner-row svg {
+    transition:
+      background 0.16s,
+      color 0.16s,
+      transform 0.16s;
+  }
+  .label-tools button:hover {
+    transform: scale(1.09);
+  }
+  .label-tools button:active {
+    transform: scale(0.94);
+  }
+}
+.owner-row {
+  grid-template-columns: 3.2em minmax(0, 1fr) auto;
+  min-height: 82px;
+  font-size: clamp(18px, 1.55vw, 28px);
+}
+.owner-row small {
+  font: 500 0.68em var(--font-mono);
+  letter-spacing: 0;
+}
+.owner-row:is(:hover, :focus-visible) :is(small, svg) {
+  color: var(--cap);
+}
+.owner-row svg {
+  transition: transform 0.2s ease;
+}
+@media (max-aspect-ratio: 1/1), (max-width: 760px) {
+  .explorer-stage {
+    top: auto;
+    width: min(100%, 380px);
+    --diameter: min(88vw, 322px);
+  }
+  .explorer-stage[data-detail] {
+    width: min(64vw, 32svh, 320px);
+  }
+  .explorer-copy > * {
+    width: 100%;
+  }
+  .explorer-copy .after-bottle {
+    order: 2;
+  }
+
+  .label-tools button:first-child {
+    left: calc(50% - var(--diameter) * 0.46);
+  }
+  .label-tools button:last-child {
+    right: calc(50% - var(--diameter) * 0.46);
+  }
+  .label-tools {
+    margin-top: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .owner-row svg {
+    transition: none;
+  }
+}
+.timeline li:before,
+.timeline li:after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 50%;
+  height: 100%;
+  width: 1px;
+  background: var(--ink);
+}
+.timeline li:last-child:before {
+  display: none;
+}
+.timeline li:after {
+  height: 9px;
+  width: 9px;
+  translate: -4px -50%;
+  border-radius: 100%;
+}
+.timeline li:last-child:after {
+  background: var(--cap);
+}
+.label-window {
+  transform: rotate(7deg);
+}
+.explorer .owner-row[aria-current='true'] svg {
+  color: var(--cap);
+}
+
+#codes li:target {
+  background: transparent;
+  color: inherit;
+}
+
+.explorer:has(#codes) .label-window {
+  touch-action: pan-y pinch-zoom;
+}
+
+@media (max-aspect-ratio: 1/1), (max-width: 760px) {
+  .explorer:has(#codes) .label-window {
+    width: var(--diameter);
+    margin-inline: auto;
+  }
+  .explorer:has(#codes) {
+    gap: 22px;
+  }
+}
+
+.explorer .owner-row[aria-current='true'] small {
+  background: var(--ink);
+  color: var(--stock);
+}
+.owner-row small {
+  width: fit-content;
+  padding: 5px 8px;
+  border-radius: 999px;
+}
+.owner-row:is(:hover, :focus-visible) svg {
+  transform: translateX(4px);
+}

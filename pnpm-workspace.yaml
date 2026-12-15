@@ -1,0 +1,9 @@
+packages:
+  - apps/*
+  - packages/*
+minimumReleaseAge: 5760
+allowBuilds:
+  sharp: true
+  esbuild: true
+  '@parcel/watcher': false
+  '@swc/core': false

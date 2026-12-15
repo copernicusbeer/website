@@ -1,0 +1,10 @@
+version = 1
+name = "Copernicus Beer"
+
+[setup]
+script = '''
+set -eu
+cd "${CODEX_WORKTREE_PATH:?Missing worktree path}"
+corepack pnpm install --frozen-lockfile
+corepack pnpm --filter web exec next typegen
+'''

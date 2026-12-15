@@ -1,0 +1,64 @@
+.beer-showcase {
+  padding-top: clamp(100px, 13svh, 154px);
+}
+.beer-feature {
+  grid-template-columns: 48% 52%;
+  padding: 1svh 0 11svh;
+}
+.beer-pair {
+  grid-area: 1/2/3/3;
+  height: min(75svh, 53vw);
+  width: min(43vw, 63svh);
+}
+.beer-print canvas,
+.beer-pair canvas {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+@media (max-aspect-ratio: 1/1), (max-width: 760px) {
+  .beer-showcase {
+    padding-top: 88px;
+  }
+  .beer-feature {
+    padding: 12px 0 42px;
+  }
+  .beer-pair {
+    width: min(82vw, 440px);
+    height: min(89vw, 45svh, 500px);
+    margin: -4vw auto 18px;
+  }
+  .beer-pair > div:first-child {
+    max-width: 40svh;
+  }
+}
+.beer-pair canvas[data-ready='false'],
+.beer-print canvas[data-ready='false'] {
+  opacity: 0;
+}
+@keyframes orbit {
+  to {
+    offset-distance: 100%;
+  }
+}
+@keyframes beer-reveal {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .beer-still,
+  .beer-pair canvas[data-ready='true'],
+  .beer-print canvas[data-ready='true'] {
+    animation: beer-reveal 400ms ease-out backwards;
+  }
+
+  .beer-showcase .satellite,
+  .beer-print .satellite {
+    cx: 0;
+    cy: 0;
+    offset-path: path('M496 140a246 76 0 1 1-492 0a246 76 0 1 1 492 0');
+    animation: orbit 32s linear -12s infinite;
+  }
+}

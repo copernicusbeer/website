@@ -1,0 +1,93 @@
+@layer theme, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@source './**/*.{ts,tsx}';
+@theme {
+  --spacing-gutter: 7vw;
+  --spacing-section: 8vw;
+  --spacing-editorial: 11vw;
+  --text-caption: clamp(0.8125rem, 1vw, 1.0625rem);
+  --text-story: clamp(1.0625rem, 1.45vw, 1.625rem);
+  --text-copy: clamp(1.125rem, 1.5vw, 1.6875rem);
+  --text-lead: clamp(1.1875rem, 1.75vw, 2rem);
+  --text-subhead: clamp(1.5625rem, 2.4vw, 3rem);
+  --text-heading: clamp(1.75rem, 3vw, 3.375rem);
+  --text-page: min(8.7vw, 10rem);
+  --color-cap: #f24031;
+  --color-stock: #fff7e8;
+  --color-ink: #160f0e;
+  --font-display: Anton, sans-serif;
+  --font-sans: 'DM Sans Variable', sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+}
+@custom-variant compact {
+  @media (max-aspect-ratio: 1/1), (max-width: 760px) {
+    @slot;
+  }
+}
+@layer theme {
+  :root {
+    @variant compact {
+      --spacing-gutter: 6vw;
+      --spacing-editorial: 5rem;
+    }
+  }
+}
+@custom-variant low {
+  @media (max-height: 520px) and (orientation: landscape) {
+    @slot;
+  }
+}
+
+@layer theme {
+  .inline-link {
+    position: relative;
+    isolation: isolate;
+  }
+  .inline-link::before {
+    content: '';
+    position: absolute;
+    inset: -0.35em -0.62em;
+    z-index: -1;
+    border-radius: inherit;
+    background: currentColor;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .inline-link:is(:hover, :focus-visible)::before {
+    opacity: 0.09;
+  }
+  .inline-link:active::before {
+    opacity: 0.16;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .inline-link::before {
+      transition: opacity 0.16s ease;
+    }
+  }
+}
+
+@keyframes enter-copy {
+  from {
+    opacity: 0.12;
+    translate: 0 1rem;
+  }
+}
+@keyframes enter-art {
+  from {
+    opacity: 0.15;
+    scale: 0.945;
+    translate: 0 1.25rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .enter-copy {
+    animation: enter-copy 520ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .enter-art {
+    animation: enter-art 700ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  :is([inert], .age-gate[data-pending='true']) :is(.enter-copy, .enter-art) {
+    animation-name: none;
+  }
+}

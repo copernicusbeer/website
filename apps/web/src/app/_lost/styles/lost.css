@@ -1,0 +1,61 @@
+@import '@fontsource/anton/latin-400.css';
+@import '@fontsource-variable/dm-sans/index.css';
+body {
+  margin: 0;
+  background: var(--color-stock);
+  color: var(--color-ink);
+  font: 500 18px var(--font-sans);
+}
+.lost-number {
+  margin: 5vh auto;
+  font: 400 min(38vw, 46svh)/1 var(--font-display);
+}
+.lost-number svg {
+  width: 1em;
+  overflow: visible;
+  color: var(--color-ink);
+}
+.lost a {
+  box-sizing: border-box;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lost-number svg {
+    animation: drift 5s ease-in-out infinite alternate;
+  }
+  .pupils {
+    animation: search-sky 6s ease infinite;
+  }
+  .lost-moon {
+    cx: 0;
+    cy: 0;
+    offset-path: path('M-31 180a211 49 0 0 0 422 0');
+    animation: pass 7s ease-in-out infinite alternate;
+  }
+}
+@keyframes pass {
+  from {
+    offset-distance: 6%;
+  }
+  to {
+    offset-distance: 94%;
+  }
+}
+@keyframes drift {
+  from {
+    transform: translateY(-2%) rotate(-5deg);
+  }
+  to {
+    transform: translateY(3%) rotate(5deg);
+  }
+}
+@keyframes search-sky {
+  0%,
+  30%,
+  100% {
+    translate: -9px 0;
+  }
+  40%,
+  80% {
+    translate: 10px 0;
+  }
+}

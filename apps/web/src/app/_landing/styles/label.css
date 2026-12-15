@@ -1,0 +1,193 @@
+[data-palette] {
+  --cap: var(--color-cap);
+  --stock: var(--color-stock);
+  --black: var(--color-ink);
+  --ink: var(--black);
+  --paper: var(--stock);
+  --base: var(--stock);
+
+  --finish: var(--cap);
+}
+[data-palette] #sky {
+  background: var(--base);
+}
+[data-palette] #sky:before {
+  background: var(--finish);
+}
+[data-palette] #night {
+  background: radial-gradient(ellipse at 75% 64%, #451b18, #140f0f 74%);
+}
+[data-palette] #eclipse {
+  background: var(--cap);
+  box-shadow: none;
+}
+
+[data-palette] .dark {
+  color: var(--stock);
+  --tone: var(--stock);
+  --reverse: var(--black);
+}
+[data-palette] .dark #planet {
+  fill: var(--stock);
+}
+[data-palette] #brew:after {
+  background: linear-gradient(#13040388, transparent 26%), #45060229;
+  mix-blend-mode: multiply;
+}
+[data-palette='label'] .track {
+  stroke: var(--black);
+  stroke-width: 1.2;
+}
+[data-palette='label'] .dark .track {
+  stroke: var(--stock);
+}
+
+[data-palette='label'] #planet {
+  stroke: var(--stock);
+  stroke-width: clamp(3px, 0.34vw, 6px);
+  vector-effect: non-scaling-stroke;
+  paint-order: stroke fill;
+}
+[data-palette='label'] header {
+  --header-surface: color-mix(in srgb, var(--stock), var(--cap) calc(100% * var(--serve, 0)));
+  --rim: 5px;
+  --glass: color-mix(in srgb, var(--header-surface) 86%, transparent);
+  transition: none;
+}
+[data-palette='label'] .dark header {
+  --header-surface: #1b1010;
+}
+[data-palette='label'] header :is(.brand, button[aria-controls='links'], nav)::before {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--rim));
+  border-radius: 100px;
+  background: var(--glass);
+  @media (pointer: fine) {
+    -webkit-backdrop-filter: blur(15px) saturate(115%);
+    backdrop-filter: blur(15px) saturate(115%);
+  }
+
+  z-index: -2;
+  pointer-events: none;
+}
+[data-palette='label'] header :is(a, button) {
+  position: relative;
+  isolation: isolate;
+  border-radius: 100px;
+  transition: none;
+}
+[data-palette='label'] header :is(a, button)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+  scale: 0.92 0.87;
+}
+[data-palette='label'] header .pill {
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+[data-palette='label'] header .pill::after {
+  background: var(--tone);
+  scale: 1;
+}
+[data-palette='label'] header :is(a, button):is(:hover, :focus-visible, :active, [aria-expanded='true']) {
+  color: var(--reverse);
+}
+[data-palette='label'] header :is(a, button):is(:hover, :focus-visible, :active, [aria-expanded='true'])::after {
+  background: var(--tone);
+  scale: 1;
+  transition: scale 0.18s ease-out;
+}
+[data-palette='label'] header a.pill:is(:hover, :focus-visible, :active)::after {
+  background: var(--cap);
+}
+[data-palette='label'] header a.pill:is(:hover, :focus-visible, :active) {
+  color: var(--black);
+}
+[data-palette='label'] header .pill span:last-child {
+  transition: translate 0.2s ease;
+}
+[data-palette='label'] header .pill:is(:hover, :focus-visible) span:last-child {
+  translate: 2px -2px;
+}
+@media (max-width: 980px) and (min-width: 761px) and (min-aspect-ratio: 1/1) {
+  [data-palette='label'] header {
+    font-size: 14px;
+  }
+  [data-palette='label'] header .brand {
+    font-size: 16px;
+  }
+  [data-palette='label'] header .pill {
+    font-size: 14px;
+  }
+  [data-palette='label'] header nav a {
+    padding: 0 10px;
+  }
+}
+@media (max-aspect-ratio: 1/1), (max-width: 760px) {
+  [data-palette='label'] header {
+    --rim: 3px;
+  }
+  header .pill {
+    padding-inline: 1em;
+  }
+  [data-palette='label'] header #links::before {
+    display: none;
+  }
+  [data-palette='label'] header button[aria-controls='links'] {
+    background: color-mix(in srgb, var(--tone) 10%, var(--header-surface));
+  }
+  #links {
+    --tone: var(--stock);
+    --reverse: var(--ink);
+    max-height: calc(100dvh - 94px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    color: var(--tone);
+    background: var(--reverse);
+    box-shadow: 0 0 0 2px var(--stock);
+  }
+  .dark #links {
+    --tone: var(--ink);
+    --reverse: var(--stock);
+    box-shadow: none;
+  }
+  #links a:focus-visible {
+    outline-offset: -3px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-palette='label'] header .pill span:last-child,
+  [data-palette='label'] header :is(a, button):is(:hover, :focus-visible, :active, [aria-expanded='true'])::after {
+    transition: none;
+  }
+}
+@media (min-width: 761px) and (aspect-ratio > 1/1) {
+  [data-palette='label'] .at-home header :is(.brand, nav):not(:hover, :focus-within)::before {
+    opacity: 0;
+  }
+}
+.zoom #drink .pill {
+  box-shadow: 0 0 0 2px var(--base);
+}
+@media (max-width: 760px) and (orientation: landscape) {
+  header .brand {
+    font-size: clamp(14px, 4.35vw, 19px);
+  }
+}
+#links [aria-current='page'] {
+  background: color-mix(in srgb, var(--tone) 11%, transparent);
+}
+@media (max-width: 360px) {
+  header .brand {
+    font-size: 13px;
+    padding-right: 2px;
+  }
+  header .pill {
+    padding-inline: 0.75em;
+  }
+}

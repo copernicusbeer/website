@@ -1,0 +1,120 @@
+html:has(.age-gate) {
+  overflow: hidden;
+}
+.age-gate {
+  padding: clamp(20px, 4vh, 58px) 5vw;
+}
+.age-stage {
+  grid-template-columns: 52% 48%;
+  padding: 4vh 3vw;
+}
+.age-copy {
+  grid-area: 1/1;
+}
+.age-copy h2 {
+  font-size: min(9vw, 16vh);
+  line-height: 1.04;
+}
+html[lang='en'] .age-copy h2 {
+  font-size: min(7vw, 15vh);
+}
+.age-art {
+  grid-area: 1/2;
+  color: var(--cap);
+  transform: rotate(-5deg);
+}
+.age-art svg {
+  width: 100%;
+  max-width: none;
+  display: block;
+}
+.age-art svg > g:first-child {
+  color: var(--ink);
+}
+.age-fields label {
+  display: grid;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.age-fields input {
+  width: 70px;
+  height: 50px;
+  border: 1.5px solid var(--ink);
+  border-radius: 100px;
+  background: transparent;
+  font: 500 20px var(--font-mono);
+  text-align: center;
+  letter-spacing: 0.07em;
+  color: inherit;
+}
+.age-fields .age-year {
+  width: 140px;
+}
+.age-fields input:focus-visible {
+  outline: 3px solid var(--cap);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .age-art .rays {
+    transform-origin: 240px 170px;
+    animation: age-spin 24s linear infinite;
+  }
+}
+@keyframes age-spin {
+  to {
+    rotate: 20deg;
+  }
+}
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+  .age-stage {
+    padding: 22px 0;
+  }
+  .age-copy h2 {
+    font-size: min(15.5vw, 10svh);
+  }
+  html[lang='en'] .age-copy h2 {
+    font-size: min(12.5vw, 9svh);
+  }
+  .age-copy p {
+    margin: 16px auto 0;
+  }
+  .age-art {
+    width: min(68vw, 30svh);
+  }
+  .age-fields input {
+    width: 60px;
+  }
+  .age-fields .age-year {
+    width: 114px;
+  }
+  .age-fields:has([name='day']) button {
+    margin-inline: 20%;
+  }
+}
+.age-gate[data-pending='true'] > * {
+  visibility: hidden;
+}
+@media (min-width: 761px) and (max-height: 520px) {
+  .age-gate {
+    padding-block: 12px;
+  }
+  .age-stage {
+    padding-block: 6px;
+  }
+  .age-art {
+    max-width: 48svh;
+    justify-self: center;
+  }
+  .age-copy h2,
+  html[lang='en'] .age-copy h2 {
+    font-size: 12svh;
+  }
+  .age-copy p,
+  .age-copy form {
+    margin-top: 10px;
+  }
+  .age-fields input {
+    height: 40px;
+  }
+}

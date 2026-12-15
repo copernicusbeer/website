@@ -1,0 +1,37 @@
+.info-page h1 {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.info-page :target {
+  scroll-margin-top: 125px;
+}
+.info-page li:target {
+  background: var(--ink);
+  color: var(--stock);
+}
+.info-art svg {
+  display: block;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .info-art .rays {
+    transform-origin: 240px 170px;
+    animation: info-sun 32s linear infinite;
+  }
+  .info-art .crescent {
+    transform-origin: 240px 170px;
+    animation: info-moon 7s ease-in-out infinite alternate;
+  }
+}
+@keyframes info-sun {
+  to {
+    rotate: 20deg;
+  }
+}
+@keyframes info-moon {
+  from {
+    rotate: -3deg;
+  }
+  to {
+    rotate: 3deg;
+  }
+}

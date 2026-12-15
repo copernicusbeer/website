@@ -1,0 +1,496 @@
+{
+  "Metadata": {
+    "title": "Copernicus Beer · Eén biermerk, {count} eigenaren",
+    "description": "Wat als je met bier drinken de wereld kon veranderen? Ontdek onze bieren, wie erover beslist en de 24 vragen en ideeën op ons etiket.",
+    "about": "Ontdek hoe de eigenaren van Copernicus Beer samen beslissen, lokaal brouwen en het merk en het recept delen.",
+    "venues": "Waar drink je Copernicus? Vind cafés en bierwinkels in Amsterdam, Arnhem en Winterswijk op de kaart en plan je route.",
+    "owner": "QR {number}"
+  },
+  "Scene": {
+    "skip": "Naar de inhoud",
+    "bottle": "Een koud flesje Copernicus IPA met een rode kroonkurk en een wit etiket met QR-codes",
+    "spin": "Draai het flesje"
+  },
+  "Navigation": {
+    "home": "Copernicus Beer startpagina",
+    "languageName": "English",
+    "menu": "Menu",
+    "about": "Over ons",
+    "label": "Het etiket",
+    "main": "Hoofdnavigatie",
+    "manifest": "Lees ons manifest",
+    "contributions": "Ontdek de 24 bijdragen"
+  },
+  "Hero": {
+    "brand": "Eén biermerk.",
+    "owners": "{count} eigenaren.",
+    "beer": "IPA · 33 cl · 5,5%"
+  },
+  "Chapters": {
+    "story": {
+      "eyebrow": "01 / Ons verhaal",
+      "heading": "Kan bier",
+      "continuation": "de wereld veranderen?",
+      "intro": "Met elke euro die je uitgeeft, maak je een keuze. Ook als je een biertje bestelt. Maar wie bepaalt wat er met die euro gebeurt?",
+      "body": "In Amsterdam begonnen we met een idee. Wat als we het merk delen en daar samen over beslissen?"
+    },
+    "collective": {
+      "eyebrow": "02 / De eigenaren",
+      "heading": "Wie bepaalt",
+      "continuation": "wat we brouwen?",
+      "intro": "We delen het merk en het recept. Ieder van ons kan met een lokale brouwer een eigen batch maken. We kunnen ook samen brouwen.",
+      "body": "Wat komt er op het etiket? Wat kost een flesje? En wat doen we met de opbrengst? Daar beslissen we samen over."
+    },
+    "ipa": {
+      "eyebrow": "03 / Ons bier",
+      "heading": "Dit is",
+      "continuation": "onze IPA.",
+      "specification": "Copernicus IPA · 33 cl · 5,5% vol.",
+      "intro": "Onze IPA is licht van kleur. Je ruikt bloemen en proeft een zachte bitterheid.",
+      "action": "Bekijk alle bieren",
+      "body": "Flesje of blikje? Voor allebei gebruiken we hetzelfde recept."
+    },
+    "label": {
+      "eyebrow": "04 / Het etiket",
+      "heading": "Waar praten",
+      "continuation": "we over?",
+      "intro": "Op ons etiket staan 24 QR-codes. Scan een QR-code en lees wat een van de eigenaren denkt over geld, macht of samenwerken.",
+      "body": "Zou je anders naar je favoriete biermerk kijken als een stukje ervan van jou was?"
+    },
+    "manifest": {
+      "eyebrow": "05 / Ons manifest",
+      "heading": "Van wie is",
+      "continuation": "de wereld?",
+      "intro": "Wat gebeurt er als meer mensen samen eigenaar zijn? Kunnen we zo geld en macht eerlijker verdelen?",
+      "body": "We beginnen met iets kleins. Een biertje."
+    }
+  },
+  "Drink": {
+    "invitation": "Daar drinken we op."
+  },
+  "Footer": {
+    "top": "Naar boven",
+    "email": "E-mail",
+    "adults": "Deze website is bedoeld voor mensen van 18 jaar en ouder.",
+    "explore": "Ontdek",
+    "community": "Copernicus",
+    "qr": "De 24 bijdragen",
+    "language": "Taal kiezen",
+    "how": "Hoe het werkt",
+    "info": "Informatie"
+  },
+  "Beers": {
+    "title": "Onze bieren",
+    "summary": "Ontdek onze IPA in flesjes en blikjes, onze 0.0 en ons jubileumbier Devil’s Share.",
+    "ipa": "Voor flesjes en blikjes gebruiken we hetzelfde recept",
+    "taste": "Onze IPA is licht van kleur, ruikt naar bloemen en smaakt licht bitter.",
+    "reviews": "Untappd",
+    "image": "Copernicus IPA in een bruin flesje en een wit blikje",
+    "zero": "Bij Wentersch in Winterswijk brouwden we onze 0.0 met gerst, tarwe en haver. Die drie granen gebruiken we ook voor onze IPA.",
+    "special": "Voor ons jubileum lieten we deze barley wine rijpen in het eikenhouten vat van The Devil’s Share Genesis, een 14 jaar oude single malt van Linkwood. We vulden er 666 flesjes mee.",
+    "source": "Proefnotitie uit",
+    "bottle": "Flesje",
+    "strength": "5,5% vol.",
+    "zeroStrength": "Minder dan 0,5% vol. · 33 cl",
+    "specialStrength": "10% vol. · 33 cl",
+    "specialIngredients": "Water, <grain>gerstemout</grain>, hop en gist. Bevat gluten.",
+    "details": "Ingrediënten en allergenen",
+    "ingredients": "Water, <grain>gerst</grain>, <grain>tarwe</grain>, <grain>haver</grain>, hop en gist. Bevat gluten.",
+    "zeroImage": "Flesje Copernicus 0.0 met blauwe kroonkurk en lichtblauw etiket",
+    "specialImage": "Flesje Copernicus × The Devil’s Share met een rood en goudkleurig etiket"
+  },
+  "Age": {
+    "headline": "18 rondjes",
+    "sun": "om de zon?",
+    "intro": "Deze website is voor bezoekers van 18 jaar en ouder. In welk jaar ben je geboren?",
+    "year": "Geboortejaar",
+    "placeholder": "JJJJ",
+    "day": "Dag",
+    "month": "Maand",
+    "exact": "Vul ook je geboortedag en -maand in.",
+    "invalidYear": "Vul een geldig geboortejaar in met vier cijfers.",
+    "invalidDate": "Vul een geldige dag en maand in.",
+    "privacy": "We onthouden alleen een geslaagde controle, 30 dagen lang.",
+    "wait": "Nog even",
+    "later": "geduld.",
+    "blocked": "Je kunt de website bezoeken vanaf je achttiende verjaardag.",
+    "continue": "Verder",
+    "js": "Schakel JavaScript in om je leeftijd te bevestigen."
+  },
+  "Lost": {
+    "title": "Uit de baan geraakt?",
+    "text": "We kunnen deze pagina niet vinden. Op de startpagina vind je ons bier en ons verhaal."
+  },
+  "Pages": {
+    "venues": {
+      "label": "Nederland",
+      "title": "Waar drink je ’m?",
+      "intro": "Kies een plaats om in te zoomen.",
+      "action": "Route",
+      "back": "Heel Nederland",
+      "zoom": "Bekijk de kaart van {city}",
+      "count": "{count, plural, one {# locatie} other {# locaties}}",
+      "local": "{city} · {count, plural, one {# locatie} other {# locaties}}",
+      "join": "Ook Copernicus schenken?"
+    },
+    "order": {
+      "label": "Bestellen en ophalen",
+      "title": "Bestellen",
+      "intro": "Kies je bier. Geef aan waar je het wilt ophalen. De verkoper laat je per e-mail weten wat er op voorraad is en hoe je kunt betalen."
+    },
+    "privacy": {
+      "label": "Copernicus Beer",
+      "title": "Privacy",
+      "intro": "Je browser controleert je leeftijd. Als je 18 jaar of ouder bent, bewaart je browser de uitkomst 30 dagen in een cookie. We bewaren je geboortedatum niet.",
+      "sections": [
+        {
+          "heading": "Als je ons schrijft",
+          "text": "Je naam, e-mailadres en bericht komen in onze gezamenlijke mailbox. We gebruiken die gegevens om je vraag te beantwoorden. Stuur geen kopie van je identiteitsbewijs of betaalgegevens mee."
+        },
+        {
+          "heading": "Als je bier aanvraagt",
+          "text": "We delen je contactgegevens, je bierkeuze, de plaats waar je het bier wilt ophalen en je opmerkingen met de verkoper. De verkoper gebruikt die gegevens om de betaling en het ophalen te regelen en je vragen te beantwoorden."
+        },
+        {
+          "heading": "Je gegevens",
+          "text": "Via het contactformulier kun je vragen welke gegevens we van je hebben. Je kunt ons ook vragen om ze te verbeteren of te verwijderen. Voor gegevens over je aankoop kun je ook rechtstreeks naar de verkoper."
+        }
+      ]
+    },
+    "contact": {
+      "label": "Copernicus Beer",
+      "title": "Contact",
+      "intro": "Wil je Copernicus schenken of heb je een vraag over ons bier? Stuur ons een bericht."
+    },
+    "qr": {
+      "label": "Copernicus Beer",
+      "title": "24 codes. 24 perspectieven.",
+      "intro": "De eigenaren van Copernicus delen het etiket. Achter elke QR-code vind je een vraag, een citaat of een idee om samen over te praten."
+    },
+    "about": {
+      "title": "Over ons"
+    },
+    "terms": {
+      "label": "Copernicus Beer",
+      "title": "Voorwaarden",
+      "intro": "Copernicus Beer is de naam die we delen. Iedere verkoper verkoopt het bier op eigen naam.",
+      "sections": [
+        {
+          "heading": "Van wie koop je het bier?",
+          "text": "Je aanvraag komt in onze gezamenlijke mailbox. Voordat je iets koopt, krijg je de naam en contactgegevens van de verkoper. Die vertelt je ook of je van een ondernemer of een particulier koopt. Je sluit de koop met die persoon."
+        },
+        {
+          "heading": "Wanneer zit je eraan vast?",
+          "text": "Met het formulier stuur je een vrijblijvende aanvraag. Je kunt die gratis wijzigen of intrekken tot je akkoord gaat. De verkoper controleert de voorraad. Je leest in de e-mail welk bier je krijgt, hoeveel je krijgt en wat je betaalt, inclusief statiegeld. De verkoper legt ook uit hoe je betaalt en waar je het bier ophaalt. De koop is rond zodra jullie het eens zijn."
+        },
+        {
+          "heading": "Wie mag het bier ophalen?",
+          "text": "Je moet 18 jaar of ouder zijn om bier te bestellen en op te halen. Neem een geldig identiteitsbewijs mee naar de afgesproken plek in Amsterdam of Winterswijk. De verkoper controleert je leeftijd voordat je alcohol meekrijgt, ook als je de leeftijdscontrole op de site al hebt gedaan."
+        },
+        {
+          "heading": "Heb je een vraag over je aankoop?",
+          "text": "Beantwoord de e-mail van de verkoper. Krijg je geen contact? Geef via ons contactformulier door waar en wanneer je het bier hebt opgehaald. Dan helpen we je de verkoper te bereiken. Je wettelijke rechten blijven gelden."
+        }
+      ]
+    },
+    "refunds": {
+      "label": "Copernicus Beer",
+      "title": "Retourbeleid",
+      "intro": "Heb je je bedacht of kreeg je het verkeerde bier mee? Beantwoord de e-mail van de verkoper.",
+      "sections": [
+        {
+          "heading": "Voor de koop",
+          "text": "Je kunt je aanvraag gratis intrekken. Heb je nog geen reactie gehad? Gebruik dan ons contactformulier met dezelfde naam en hetzelfde e-mailadres als bij je aanvraag."
+        },
+        {
+          "heading": "Na de koop",
+          "text": "Koop je van een particulier? Vraag de verkoper dan wat je kunt terugbrengen. Koop je als consument op afstand van een ondernemer? Dan heb je meestal 14 dagen bedenktijd vanaf de dag na ontvangst. Je hoeft geen reden te geven. Zelf ophalen sluit dit recht op zich niet uit."
+        },
+        {
+          "heading": "Hoe stuur je bier terug?",
+          "text": "Laat de verkoper duidelijk weten welke koop je wilt annuleren. Vraag om het retouradres of spreek af waar je het bier terugbrengt. Bij wettelijke bedenktijd heb je na je melding 14 dagen om het bier terug te geven of te sturen. Je betaalt de retourzending alleen zelf als de verkoper je dit vooraf heeft verteld."
+        },
+        {
+          "heading": "Wanneer krijg je je geld terug?",
+          "text": "Ontbind je de hele koop binnen de wettelijke bedenktijd? Dan betaalt de verkoper binnen 14 dagen na je melding het hele bedrag terug, inclusief eventuele standaard bezorgkosten. De verkoper mag wachten tot het bier terug is of je een verzendbewijs laat zien, afhankelijk van wat het eerst gebeurt."
+        },
+        {
+          "heading": "Klopt er iets niet?",
+          "text": "Kreeg je een beschadigd flesje of het verkeerde bier? Vertel de verkoper wat er misging. Een foto en het batchnummer op het etiket kunnen helpen. Ook na de bedenktijd kun je een probleem melden. De verkoper bespreekt met je of je ander bier of je geld terugkrijgt."
+        }
+      ]
+    },
+    "cookies": {
+      "label": "Copernicus Beer",
+      "title": "Cookies",
+      "intro": "We gebruiken functionele cookies voor de leeftijdscontrole en je taalkeuze. We plaatsen geen cookies voor advertenties of statistieken.",
+      "sections": [
+        {
+          "heading": "Wat bewaren we?",
+          "text": "Je browser controleert je leeftijd op je eigen apparaat. Ben je 18 jaar of ouder? Dan bewaart je browser 30 dagen lang de cookie copernicus.age met de waarde “allowed”. Beide taalversies gebruiken dezelfde cookie. We bewaren je geboortedatum niet."
+        },
+        {
+          "heading": "Heb je je vergist?",
+          "text": "Vul je een ongeldige datum in of ben je jonger dan 18 jaar? Dan bewaren we de uitkomst niet. Vernieuw de pagina om je gegevens opnieuw in te vullen. Ook bij het ophalen controleert de verkoper je leeftijd."
+        },
+        {
+          "heading": "Welke taal zie je?",
+          "text": "Open je een link zonder taalcode, bijvoorbeeld via het etiket? Dan gebruiken we je taalkeuze of de taal van je browser. Met de cookie copernicus.locale onthouden we je taalkeuze (nl of en) maximaal één jaar."
+        },
+        {
+          "heading": "Hoe verwijder je de cookie?",
+          "text": "Verwijder de cookies voor deze site in je browserinstellingen en vernieuw de pagina. Blokkeer je cookies? Dan kan de leeftijdscontrole op elke pagina terugkomen. Voor andere websites die je via onze links bezoekt, geldt hun eigen cookiebeleid."
+        }
+      ]
+    }
+  },
+  "About": {
+    "question": "Waarom",
+    "subject": "Copernicus?",
+    "lead": "Copernicus liet zien dat de aarde om de zon draait. In Amsterdam vroegen we ons af waarom een biermerk om één eigenaar zou moeten draaien.",
+    "origin": "Wie zit er aan tafel?",
+    "holders": "We delen het merk en het recept. Er zijn {count} digitale eigendomsbewijzen. We noemen ze NFT’s. Elke eigenaar kan voorstellen doen en meebeslissen.",
+    "why": "Samen vormen we een DAO, een groep die zichzelf bestuurt. Hoeveel van de opbrengst steken we in de volgende batch? Daar beslissen we samen over.",
+    "principle": "Van idee tot bier",
+    "proposal": "Iemand stelt iets voor",
+    "propose": "Stel, je wilt onze IPA in je eigen stad laten brouwen. Welke brouwer zou je vragen?",
+    "decision": "We beslissen samen",
+    "decide": "Brouwen we samen, dan kiezen we de brouwer, bepalen we de prijs en ontwerpen we het etiket.",
+    "brewing": "We brouwen lokaal",
+    "solo": "Je kunt als eigenaar ook zelf met ons recept en etiket naar een lokale brouwer stappen.",
+    "progress": "Samen gebrouwen in {batch} batches",
+    "total": "liter bier in totaal",
+    "milestone": "Onze eerste batch was 20 liter. In {batch} batches hebben we {litres, number} liter gebrouwen.",
+    "brew": "Nog één",
+    "recipe": "proefje.",
+    "batch": "Onze eerste batch was maar 20 liter. Voor de tweede schakelden we een brouwerij in. Binnen een paar weken was de IPA op.",
+    "can": "Bij batch vijf probeerden we iets nieuws. Hoe smaakt dezelfde IPA uit een blikje in plaats van een flesje?",
+    "today": "Voor ons jubileum maakten we samen met The Devil’s Share een vatgerijpte barley wine. En voor batch twaalf brouwden we onze 0.0.",
+    "network": "Waar praten we over?",
+    "codes": "Op ons etiket staan 24 QR-codes. Elke QR-code leidt naar een vraag, een citaat of een idee van een van de eigenaren.",
+    "example": "Probeer deze eens aan tafel. Als je een stukje van je favoriete merk bezat, waar zou je dan over willen meebeslissen?"
+  },
+  "Photos": {
+    "group": "De groep rond een tafel met dozen Copernicus op het terras.",
+    "tasting": "Een glas bier proeven bij de tank met het opschrift Copernicus.",
+    "qr": "Op de flesjes zie je de QR-codes op het etiket.",
+    "venues": "Twee mensen in gesprek aan een cafétafel met Copernicus.",
+    "order": "Een blikje en een flesje Copernicus IPA naast elkaar op tafel."
+  },
+  "OwnerQuestions": {
+    "1": {
+      "title": "Elke euro telt",
+      "question": "Wat als je met bier drinken de wereld kon veranderen? Met elke euro die je uitgeeft, maak je een keuze. Bij Copernicus willen we ontdekken hoe we geld en macht eerlijker kunnen verdelen.",
+      "prompt": "Als jij de opbrengst van dit biertje mocht verdelen, wie zou dan welk deel krijgen?"
+    },
+    "2": {
+      "title": "Waarde of hebzucht",
+      "question": "Gaat het bij crypto om waarde creëren of om ontdekken hoe hebzuchtig we zijn?",
+      "prompt": "Wat zou je met crypto doen als je er nooit winst op kon maken?"
+    },
+    "3": {
+      "title": "De aarde en de zon",
+      "question": "Noem één reden waarom het nieuwe idee van decentralisatie net zo verbijsterend is als de ontdekking van Copernicus dat de aarde om de zon draait en niet andersom.",
+      "prompt": "Wat zou er in jouw buurt veranderen als de bewoners zelf het geld mochten verdelen?"
+    },
+    "4": {
+      "title": "Van wie is Big Tech?",
+      "question": "Wat zou er veranderen als de grote techbedrijven gemeenschappelijk bezit waren?",
+      "prompt": "Als de gebruikers van je favoriete app morgen de baas waren, welke regel zou er dan als eerste sneuvelen?"
+    },
+    "5": {
+      "title": "Je favoriete merk",
+      "question": "Stel dat je een stukje van je favoriete merk kon bezitten en over belangrijke beslissingen kon stemmen. Zou dat het merk voor jou nog specialer maken?",
+      "prompt": "Stel, je mag één ding veranderen aan dit bier. Wat stel je voor?"
+    },
+    "6": {
+      "title": "Bier en verandering",
+      "question": "Wat als je met bier drinken de wereld kon veranderen? Met elke euro die je uitgeeft, maak je een keuze. Bij Copernicus willen we ontdekken hoe we geld en macht eerlijker kunnen verdelen.",
+      "prompt": "Wanneer heb je voor het laatst iets gekocht omdat je het eens was met de makers?"
+    },
+    "7": {
+      "title": "Vooruitgang",
+      "question": "De grootste stappen vooruit in onze beschaving, of het nu gaat om architectuur of schilderkunst, wetenschap en literatuur, industrie of landbouw, zijn nooit van een centrale overheid gekomen.",
+      "prompt": "Welke uitvinding had volgens jou nooit bestaan zonder hulp van de overheid?",
+      "credit": "Milton Friedman"
+    },
+    "8": {
+      "title": "Energie en macht",
+      "question": "Centrale netwerken van computers die toezicht houden en gegevens vastleggen, kunnen het gedrag van individuele mensen nu al volgen. De overstap naar kernenergie zal waarschijnlijk precies de omstandigheden scheppen waarin computers een nieuwe, blijvende vorm van onderdrukking mogelijk maken. Alleen door de energieproductie te decentraliseren, de kartels die haar monopoliseren op te breken en nieuwe, decentrale energietechnieken te ontwikkelen, kunnen we de ecologische en culturele omstandigheden herstellen waarin de politieke democratie in Europa ontstond.",
+      "prompt": "Als je straat samen stroom opwekt, wie krijgt dan het overschot?",
+      "credit": "Marvin Harris"
+    },
+    "9": {
+      "title": "Macht en machines",
+      "question": "We zien op dit moment hoe alles geautomatiseerd en gedemocratiseerd wordt. Mensen gebruiken er dure woorden voor, maar het is heel eenvoudig. Automatisering en democratisering.",
+      "prompt": "Welke beslissing laat jij graag aan een machine over? En welke houd je liever zelf?"
+    },
+    "10": {
+      "title": "Eigendom op het web",
+      "question": "Een nieuwe kijk op eigendom botst met nieuwe technologie. We staan aan de vooravond van het derde tijdperk van het web.",
+      "prompt": "Wat van jou zou er verdwijnen als je morgen je account opheft?",
+      "credit": "@kiara_bellido"
+    },
+    "11": {
+      "title": "Twijfel en zelfvertrouwen",
+      "question": "Het probleem met deze wereld is dat slimme mensen vol twijfel zitten en de domste mensen het meeste zelfvertrouwen hebben.",
+      "prompt": "Wanneer heeft iemand aan deze tafel je voor het laatst van gedachten doen veranderen?",
+      "credit": "Charles Bukowski"
+    },
+    "12": {
+      "title": "Concurrentie of bijdragen",
+      "question": "Web2 beloont concurrentie. Web3 beloont bijdragen.",
+      "prompt": "Wie verdient er meer waardering in je buurt en wat draagt diegene bij?",
+      "credit": "@jackbutcher"
+    },
+    "13": {
+      "title": "Een derde boeking",
+      "question": "Dubbel boekhouden leidde tot de industriële revolutie. Besluiten kwamen centraal tot stand en hiërarchische organisaties konden het beste waarde creëren. Drievoudig boekhouden legde de basis voor een decentrale wereld. Besluiten zullen decentraal tot stand komen en open systemen zijn beter in het creëren van waarde.",
+      "prompt": "Wie zou je de rekening van vanavond laten controleren als iedereen een ander bedrag in gedachten had?",
+      "credit": "@APompliano",
+      "context": "Stel, de brouwer en het café bewaren elk hun eigen boekhouding. De derde boeking is een digitaal ondertekend bewijs van de levering dat ze allebei kunnen controleren."
+    },
+    "14": {
+      "title": "Stad of pretpark",
+      "question": "Economieën die van onderaf groeien, gaan op steden lijken. Economieën die één bedrijf bezit en van bovenaf bestuurt, gaan op pretparken lijken. Eén bedrijf kan nooit tippen aan de creativiteit van een bloeiend ecosysteem.",
+      "prompt": "Wat zou er uit je stad verdwijnen als één bedrijf er alles voor het zeggen had?",
+      "credit": "@cdixon"
+    },
+    "15": {
+      "title": "Van top naar netwerk",
+      "question": "De oude wereld van hiërarchieën tegenover de nieuwe wereld van netwerken.",
+      "prompt": "Wanneer werkt samen beslissen beter en wanneer wil je dat iemand de knoop doorhakt?"
+    },
+    "16": {
+      "title": "Wie stemt er mee?",
+      "question": "In deze bijdrage ging het over drie grote vermogensbeheerders. BlackRock, State Street en Vanguard beleggen geld voor anderen. Hoeveel invloed op bedrijven komt zo bij een paar partijen terecht?",
+      "prompt": "Als een fonds jouw geld belegt, wie moet dan namens jou stemmen?"
+    },
+    "17": {
+      "title": "Bier en identiteit",
+      "question": "Als je bier drinkt, vervaagt je identiteit op een prettige manier.",
+      "prompt": "Wat kom je over iemand te weten als je een avond lang niet naar werk vraagt?"
+    },
+    "18": {
+      "title": "Vaste gewoontes",
+      "question": "Als je altijd doet wat je altijd deed, krijg je altijd wat je altijd kreeg.",
+      "prompt": "Welke gewoonte zou je bij de volgende brouwdag eens overboord gooien?"
+    },
+    "19": {
+      "title": "Na Google",
+      "question": "Wat komt er na Google en andere internetdiensten die zo groot en machtig zijn geworden? Een mogelijk antwoord is het decentrale internet. Dat is een losse verzameling diensten en protocollen die gebruikers weer zeggenschap moet geven en gezamenlijk eigendom en verzet tegen censuur mogelijk moet maken. Deze ideeën staan nog in de kinderschoenen, maar kunnen onze ervaring van het internet net zo ingrijpend veranderen als de stap van web 1.0 naar 2.0.",
+      "prompt": "Hoe zou je een zoekmachine betalen die van de gebruikers zelf is?"
+    },
+    "20": {
+      "title": "Je eigen gegevens",
+      "question": "Het decentrale web, ook wel DWeb, kan ons de kans geven om de controle over onze gegevens terug te pakken van grote techbedrijven. Hoe werkt het en wanneer is het zover?",
+      "prompt": "Welke gegevens zou je morgen bij een bedrijf terug willen halen?"
+    },
+    "21": {
+      "title": "Waar meld ik me aan?",
+      "question": "Het decentrale web heeft me overtuigd. Waar kan ik me aanmelden?",
+      "prompt": "Als je morgen bij Copernicus aan tafel zat, wat zou je als eerste voorstellen?",
+      "context": "Er is geen centraal loket. Elk project organiseert zich op zijn eigen manier. Benieuwd hoe het bij Copernicus gaat? Stuur ons je idee."
+    },
+    "22": {
+      "title": "Geld zonder bank",
+      "question": "Stel je voor dat je geld kunt lenen of uitlenen zonder tussenkomst van een bank. Dat is een van de ideeën achter decentrale financiering, ook wel DeFi genoemd.",
+      "prompt": "Zou je een vriend geld lenen op een handdruk?"
+    },
+    "23": {
+      "title": "Kennismaken met Web3",
+      "question": "Een idee achter Web3 is dat je samen eigenaar kunt zijn van de diensten die je online gebruikt. Hoe werkt zoiets bij een biermerk?",
+      "prompt": "Wie betaalt er mee als de volgende batch duurder uitvalt?",
+      "context": "Bij Copernicus delen we het merk en het recept. In een openbaar digitaal register, de blockchain, kun je zien wanneer een eigendomsbewijs (NFT) van eigenaar wisselt. Maar als de brouwer meer moet rekenen, moeten we nog steeds samen beslissen. Leggen we zelf bij of maken we het bier duurder?"
+    },
+    "24": {
+      "title": "Een zwerm spreeuwen",
+      "question": "In het dierenrijk zie je veel mooie voorbeelden van verbondenheid. Het indrukwekkendst is misschien wel een zwerm van duizenden spreeuwen die samen één zichtbaar geheel vormen, alsof ze deel uitmaken van één groter bewustzijn.",
+      "prompt": "Wanneer heb jij voor het laatst iets samen voor elkaar gekregen zonder dat iemand de leiding nam?"
+    }
+  },
+  "Owners": {
+    "all": "Alle bijdragen",
+    "next": "Volgende bijdrage",
+    "chain": "Bekijk NFT op Etherscan",
+    "previous": "Vorige bijdrage",
+    "rotateLeft": "Draai naar links",
+    "rotateRight": "Draai naar rechts",
+    "hint": "Sleep om te draaien · Tik op een QR-code",
+    "minted": "Uitgegeven",
+    "received": "Overgedragen",
+    "history": "Eigenaarschap en NFT-geschiedenis",
+    "how": "Hoe werkt het eigenaarschap?",
+    "explanation": "Bij elke QR-code hoort een digitaal eigendomsbewijs. Dat noemen we een NFT. De 24 eigenaren delen het merk en het recept. Elke eigenaar kan een batch laten brouwen en voorstellen doen over de prijs, het etiket en de distributie.",
+    "explanationLabel": "Elke eigenaar heeft een plek op het etiket voor een eigen bijdrage. Bij elke bijdrage zie je wanneer de bijbehorende NFT van eigenaar is gewisseld.",
+    "random": "Andere vraag",
+    "share": "Deel deze vraag",
+    "copied": "Link gekopieerd",
+    "copy": "Kopieer deze link",
+    "contact": "Praat met ons mee"
+  },
+  "Order": {
+    "beer": "Kies je bier",
+    "details": "Je gegevens",
+    "bottles": "24 flesjes",
+    "cans": "24 blikjes",
+    "single": "1 flesje",
+    "less": "Minder",
+    "more": "Meer",
+    "pickup": "Ophalen in",
+    "comments": "Opmerkingen (optioneel)",
+    "adult": "Ik ben 18 jaar of ouder.",
+    "submit": "Aanvraag versturen",
+    "empty": "Kies hoeveel bier je wilt bestellen.",
+    "invalid": "Controleer je gegevens en aantallen.",
+    "error": "We konden je aanvraag niet versturen. Probeer het later opnieuw of stuur ons een e-mail.",
+    "success": "Bedankt voor je aanvraag!",
+    "followup": "De verkoper laat je per e-mail weten welk bier er op voorraad is, hoe je kunt betalen en wanneer je het kunt ophalen.",
+    "total": "Totaal",
+    "deposit": "Statiegeld",
+    "subtotal": "Bier",
+    "collect": "Ophalen in {town}",
+    "pickupInfo": "Je aanvraag is vrijblijvend. De verkoper neemt per e-mail contact met je op om het ophalen af te spreken. Neem je identiteitsbewijs mee als je je bier ophaalt."
+  },
+  "Contact": {
+    "title": "Contact",
+    "intro": "Wil je Copernicus schenken of heb je een vraag over ons bier? Stuur ons een bericht.",
+    "message": "Je bericht",
+    "submit": "Bericht versturen",
+    "success": "Bedankt!",
+    "body": "Je bericht is onderweg. We antwoorden per e-mail.",
+    "invalid": "Controleer je naam, e-mailadres en bericht.",
+    "error": "We konden je bericht niet versturen. Probeer het later opnieuw of stuur ons een e-mail.",
+    "event": "Copernicus op je evenement?",
+    "eventBody": "Voor een speciale bestelling kunnen we tijdelijk een QR-code op het etiket koppelen aan je programma of een boodschap voor je gasten.",
+    "eventAction": "Vertel ons over je evenement"
+  },
+  "Manifest": {
+    "title": "Ons manifest",
+    "description": "Waarom we het merk en het recept van Copernicus Beer delen, samen beslissen en met 24 QR-codes een gesprek beginnen.",
+    "question": "Wat als je met bier drinken de wereld een beetje beter kon maken?",
+    "toast": "Huzzah! Daar drinken we op.",
+    "lead": "Met elke euro die je uitgeeft, maak je een keuze. En daarmee bepaal je voor een deel hoe de wereld eruitziet. Ook als je een biertje bestelt.",
+    "aim": "We willen geld en macht eerlijker verdelen. Nu gaat de winst vaak naar een kleine groep. Bij Copernicus Beer willen we dat iedereen die meewerkt, deelt in wat dat oplevert.",
+    "aside": "En ondertussen zorgen we dat er genoeg bier is voor iedereen.",
+    "why": "Waarom decentralisatie?",
+    "wealth": "Sla de krant open en je ziet hoe ongelijk de rijkdom in de wereld verdeeld is. Wie veel bezit, krijgt vaak ook veel te zeggen. Wie ver van die macht af staat, heeft steeds minder invloed op beslissingen die hem of haar wel degelijk raken.",
+    "privacy": "Dat gaat ook over de vrijheid om je eigen keuzes te maken. Hoeveel heb je bijvoorbeeld nog over je privacy te zeggen als een handvol bedrijven bepaalt wat er met je gegevens gebeurt?",
+    "tech": "Nieuwe technologie maakt het makkelijker om eigendom over veel mensen te verdelen en samen bij te houden wie waarover mag beslissen. Dat noemen we decentralisatie. De techniek staat nog in de kinderschoenen. Juist daarom willen we ermee aan de slag. Hoe meer mensen iets uitproberen, hoe sneller we van elkaar leren.",
+    "beer": "En waarom dan bier?",
+    "friends": "Omdat je een goed biertje aan je vrienden wilt laten proeven. En omdat je aan tafel heel goed met elkaar kunt praten over wie de eigenaar is van wat er op tafel staat.",
+    "network": "Zo breiden we ons beer‑2‑beer-netwerk uit.",
+    "label": "Daarom staan er 24 QR-codes op ons etiket. Elke QR-code geeft je iets om over te praten. Over geld, over macht of over hoe je samen iets voor elkaar krijgt.",
+    "practice": "We proberen het zelf.",
+    "share": "We delen het eigendom van Copernicus Beer met een groep bierdrinkers die nieuwsgierig zijn naar decentralisatie. Het merk en het recept zijn van ons samen. Met dat recept kan ieder van ons bij een brouwer in de buurt terecht. Zo kan hetzelfde bier op verschillende plekken worden gebrouwen.",
+    "decide": "Iedere eigenaar kan een voorstel doen. Wat gaan we brouwen, wanneer, waar en hoeveel? Hoe komen we aan het geld voor de volgende batch? Hoe moet het etiket eruitzien? Hoe krijgen we het bier bij jou in het café en wat mag het kosten?",
+    "end": "Over al die vragen beslissen we samen. En nu we toch met elkaar aan tafel zitten, zijn we ook benieuwd naar jouw antwoord."
+  },
+  "Form": {
+    "name": "Naam",
+    "email": "E-mailadres",
+    "pending": "Bezig met versturen…",
+    "preview": "Dit is een lokale test. Er is geen e-mail verstuurd.",
+    "home": "Terug naar de startpagina"
+  }
+}
