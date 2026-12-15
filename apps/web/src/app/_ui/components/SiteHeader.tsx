@@ -24,7 +24,7 @@ const SiteHeader = async ({ locale, page }: Props) => {
         href={home + '#home'}
         aria-label={t('Navigation.home')}
       >
-        <Brand size={52} className="size-[2.15em]" />
+        <Brand playful size={52} className="size-[2.15em]" />
       </Anchor>
       <Navigation menu={t('Navigation.menu')} label={t('Navigation.main')}>
         <Anchor
