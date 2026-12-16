@@ -121,18 +121,11 @@ const ManifestPage = async ({ locale }: { locale: Locale }) => {
           <Typography
             as="div"
             variant="bodyLg"
-            className="col-start-2 row-span-2 row-start-1 max-w-[52ch] compact:col-auto compact:row-auto compact:justify-self-center"
+            className="max-w-[52ch] compact:justify-self-center"
           >
             <p className="mt-0">{t('Manifest.share')}</p>
             <p>{t('Manifest.decide')}</p>
             <p className="mb-0">{t('Manifest.local')}</p>
-          </Typography>
-          <Typography
-            as="p"
-            variant="detail"
-            className="m-0 max-w-[38ch] border-0 border-t border-solid border-ink/30 pt-4 text-base leading-relaxed compact:max-w-[52ch]"
-          >
-            {t('Manifest.end')}
           </Typography>
         </section>
         <section className="mt-section grid grid-cols-[1fr_40%] items-center gap-section compact:mt-14 compact:grid-cols-1">
