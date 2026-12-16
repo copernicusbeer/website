@@ -2,6 +2,7 @@ import type { Locale } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 
+import '@/app/_ui/styles/reading.css';
 import OWNER_COUNT from '@/app/_content/data/owners';
 import ExternalButton from '@/app/_ui/components/Button/ExternalButton';
 import OrbitPhoto from '@/app/_ui/components/OrbitPhoto';
@@ -108,7 +109,7 @@ const AboutPage = async ({ locale }: { locale: Locale }) => {
               fill
               unoptimized
               alt={t('Photos.tasting')}
-              className="brew-shot object-cover object-[20%_center] grayscale"
+              className="photo-pan object-cover object-[20%_center] grayscale"
             />
           </div>
           <div className="self-center">

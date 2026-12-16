@@ -19,7 +19,7 @@
     "label": "The label",
     "main": "Main navigation",
     "manifest": "Read our manifesto",
-    "contributions": "Explore all 24 contributions"
+    "contributions": "See all 24 contributions"
   },
   "Hero": {
     "brand": "One beer brand.",
@@ -31,38 +31,33 @@
       "eyebrow": "01 / Our story",
       "heading": "Can beer",
       "continuation": "change the world?",
-      "intro": "Every euro you spend is a choice. Even when you order a beer. But who decides where that euro goes?",
-      "body": "In Amsterdam we had an idea. What if we shared a beer brand and made those decisions together?"
+      "body": "When we brewed our first beer in Amsterdam, we wanted to try something. What happens when you run a beer brand together?"
     },
     "collective": {
       "eyebrow": "02 / The owners",
-      "heading": "Who decides",
-      "continuation": "what we brew?",
-      "intro": "We share the brand and the recipe. Any of us can take that recipe to a local brewer and make a batch. We can also brew together.",
-      "body": "What goes on the label? What should a bottle cost? Where do the proceeds go? We decide together."
+      "heading": "Owned by",
+      "continuation": "all 24 of us.",
+      "body": "We share the brand and the recipe. Any of us can take that recipe to a local brewer. When we brew together, we decide what goes on the label, how much a bottle costs and where the money goes."
     },
     "ipa": {
       "eyebrow": "03 / Our beer",
       "heading": "Meet",
       "continuation": "our IPA.",
       "specification": "Copernicus IPA · 33 cl · 5.5% vol.",
-      "intro": "Our IPA is pale with a floral aroma and a gentle bitterness.",
-      "action": "Explore all beers",
-      "body": "Bottle or can? We use the same recipe for both."
+      "action": "See all beers",
+      "body": "Our IPA is pale, with a floral aroma and a gentle bitterness. Available in bottles and cans."
     },
     "label": {
       "eyebrow": "04 / The label",
-      "heading": "What shall",
-      "continuation": "we talk about?",
-      "intro": "Our label has 24 QR codes. Scan a QR code for an owner’s take on money, power or working together.",
-      "body": "Would you see your favourite beer brand differently if you owned a piece of it?"
+      "heading": "Why 24",
+      "continuation": "QR codes?",
+      "body": "Each of us has a QR code on the label with a question, an idea or a story to share. Try scanning one next time you’re having a beer with friends."
     },
     "manifest": {
       "eyebrow": "05 / Our manifesto",
       "heading": "Who owns",
       "continuation": "the world?",
-      "intro": "What happens when more people share ownership? Can we spread money and power more fairly that way?",
-      "body": "We’re starting small. With a beer."
+      "body": "We think sharing ownership can help spread money and power more fairly. With Copernicus Beer, we’re putting that idea to the test."
     }
   },
   "Drink": {
@@ -82,12 +77,12 @@
   "Beers": {
     "title": "Our beers",
     "summary": "Explore our IPA in bottles and cans, our 0.0 and our anniversary beer, Devil’s Share.",
-    "ipa": "We use the same recipe for bottles and cans",
-    "taste": "Our IPA is pale with a floral aroma and a gentle bitterness.",
+    "ipa": "Bottle & can",
+    "taste": "This is the beer we started with. We brewed just 20 litres in our first batch in Amsterdam. It’s a pale IPA with a floral aroma and a gently bitter finish.",
     "reviews": "Untappd",
     "image": "Copernicus IPA in an amber bottle and a white can",
-    "zero": "We brewed our 0.0 at Wentersch in Winterswijk. We used barley, wheat and oats, the same three grains as in our IPA.",
-    "special": "We aged our anniversary barley wine in the same oak cask that held The Devil’s Share Genesis, a 14-year-old Linkwood single malt. We filled just 666 bottles.",
+    "zero": "We based our 0.0 on our IPA recipe. It has the same floral aroma and gentle bitterness, with less than 0.5% alcohol.",
+    "special": "We brewed this anniversary barley wine with The Devil’s Share. It aged in the oak cask that once held Genesis, their 14-year-old Linkwood single malt. We filled exactly 666 bottles.",
     "source": "Tasting note from",
     "bottle": "Bottle",
     "strength": "5.5% vol.",
@@ -125,18 +120,20 @@
     "venues": {
       "label": "Netherlands",
       "title": "Where to drink",
-      "intro": "Select a town to zoom in.",
+      "intro": "Pick a town on the map.",
       "action": "Directions",
-      "back": "Netherlands",
+      "back": "Back to the map",
       "zoom": "Explore {city}",
       "count": "{count, plural, one {# venue} other {# venues}}",
       "local": "{city} · {count, plural, one {# venue} other {# venues}}",
-      "join": "Want to serve Copernicus?"
+      "join": "Copernicus at your bar?",
+      "invite": "We’re looking for bars and beer shops to stock Copernicus. Interested?",
+      "actionContact": "Get in touch"
     },
     "order": {
       "label": "Orders and pickup",
       "title": "Order",
-      "intro": "Choose your beer and pickup location. The seller will email you to confirm what’s in stock and how to pay."
+      "intro": "Choose your beer and where to pick it up. One of our owners will email you to confirm what’s in stock and how to pay."
     },
     "privacy": {
       "label": "Copernicus Beer",
@@ -164,8 +161,8 @@
     },
     "qr": {
       "label": "Copernicus Beer",
-      "title": "24 codes. 24 perspectives.",
-      "intro": "The owners of Copernicus share the label. Each QR code opens a question, a quote or an idea to discuss over a beer."
+      "title": "24 owners on one label.",
+      "intro": "Each of us has a spot on the label. Spin the bottle and pick a QR code to see what that owner wants to share."
     },
     "about": {
       "title": "About us"
@@ -248,23 +245,23 @@
     "question": "Why",
     "subject": "Copernicus?",
     "lead": "Copernicus showed how the Earth revolves around the sun. In Amsterdam we started wondering why a beer brand should revolve around one owner.",
-    "origin": "Who gets a seat at the table?",
-    "holders": "We share the brand and the recipe. We split ownership into {count} digital tokens called NFTs. Anyone who holds one can make proposals and help decide what we do.",
-    "why": "Together we form a DAO, a group that governs itself. How much of the proceeds should go into our next batch? That’s for us to decide together.",
-    "principle": "From idea to beer",
-    "proposal": "An owner has an idea",
-    "propose": "Say you want to brew our IPA in your own town. Which local brewer would you ask?",
+    "origin": "How do we share ownership?",
+    "holders": "The {count} of us share the brand and the recipe. Any of us can make a proposal and vote on ideas from the others.",
+    "why": "How do you give everyone a say when you can’t all sit around the same table? We try out new technology so we can work on a proposal together and look up what we agreed on later.",
+    "principle": "Brewing your own batch",
+    "proposal": "Choose a brewer",
+    "propose": "As an owner, you can take our recipe and label to a brewer near you.",
     "decision": "We decide together",
     "decide": "When we brew together, we choose the brewer, set the price and design the label.",
-    "brewing": "We brew locally",
-    "solo": "Each owner can also take our recipe and label to a local brewer and start a batch independently.",
-    "progress": "Total across {batch} batches",
-    "total": "litres of beer in total",
+    "brewing": "Brew locally",
+    "solo": "You and the brewer agree on how much to brew and when.",
+    "progress": "{batch} batches",
+    "total": "litres of beer",
     "milestone": "Our first batch was 20 litres. We’ve brewed {litres, number} litres across {batch} batches.",
-    "brew": "One more",
-    "recipe": "taste.",
+    "brew": "How it",
+    "recipe": "started",
     "batch": "Our first batch was just 20 litres. We asked a brewery to make the second batch. The IPA sold out in a few weeks.",
-    "can": "For batch five we tried something new. How would the same IPA taste from a can instead of a bottle?",
+    "can": "We canned our IPA for the first time with batch five.",
     "today": "For our anniversary we made a barrel-aged barley wine with The Devil’s Share. For batch twelve we brewed our 0.0.",
     "network": "What’s on your mind?",
     "codes": "Our label carries 24 QR codes. Each one opens a question, a quote or an idea from one of the owners.",
@@ -398,10 +395,10 @@
       "prompt": "Would you lend a friend money on a handshake?"
     },
     "23": {
-      "title": "Introducing Web3",
-      "question": "One idea behind Web3 is that the people who use an online service can own it together. How would that work for a beer brand?",
-      "prompt": "Who pays if the next batch costs more than planned?",
-      "context": "At Copernicus we share the brand and recipe. A public digital record called a blockchain shows when a token of ownership (an NFT) changes hands. But if the brewer raises the price, we still have to decide together. Do we put in more money ourselves or charge more for the beer?"
+      "title": "Who covers the difference?",
+      "question": "Imagine the brewer calls. The next batch will cost more. Do we cover the difference ourselves or charge more per bottle?",
+      "prompt": "What’s a fair price for a beer?",
+      "context": "At Copernicus, any of the 24 owners can make a proposal. What would you suggest to the others?"
     },
     "24": {
       "title": "A flock of starlings",
@@ -410,24 +407,20 @@
     }
   },
   "Owners": {
-    "all": "All contributions",
+    "all": "All QR codes",
     "next": "Next contribution",
-    "chain": "View NFT on Etherscan",
     "previous": "Previous contribution",
     "rotateLeft": "Rotate left",
     "rotateRight": "Rotate right",
     "hint": "Drag to rotate · Tap a QR code",
-    "minted": "Issued",
-    "received": "Transferred",
-    "history": "Ownership and NFT history",
-    "how": "How does ownership work?",
-    "explanation": "Each QR code corresponds to a digital record of ownership called an NFT. The 24 owners share the brand and the recipe. Each owner can ask a brewer to make a batch and propose changes to the price, label or distribution.",
-    "explanationLabel": "Each owner has space on the label for a contribution. Open a contribution to see when the corresponding NFT changed hands.",
+    "how": "Who owns Copernicus Beer?",
+    "explanation": "The 24 of us own Copernicus Beer together. Any of us can have a batch brewed. We decide together what to charge, what goes on the label and where to sell our beer.",
+    "explanationLabel": "Each of us has a QR code on the label and chooses what to share there.",
     "random": "Another question",
     "share": "Share this question",
     "copied": "Link copied",
     "copy": "Copy this link",
-    "contact": "Join the conversation"
+    "contact": "Send us your idea"
   },
   "Order": {
     "beer": "Choose your beer",
@@ -445,12 +438,12 @@
     "invalid": "Check your details and quantities.",
     "error": "We couldn’t send your request. Try again later or email us.",
     "success": "Thanks for your request!",
-    "followup": "The seller will email you to confirm which beers are in stock, how to pay and when to pick them up.",
+    "followup": "One of our owners will email you to confirm what’s in stock, how to pay and when to pick up your beer.",
     "total": "Total",
     "deposit": "Deposit",
     "subtotal": "Beer",
     "collect": "Pickup in {town}",
-    "pickupInfo": "You decide whether to buy after the seller emails you about payment and pickup. Bring your ID when you pick up your beer."
+    "pickupInfo": "You can decide whether to buy after we email you. Bring your ID when you pick up your beer."
   },
   "Contact": {
     "title": "Contact",
@@ -462,7 +455,7 @@
     "invalid": "Check your name, email address and message.",
     "error": "We couldn’t send your message. Try again later or email us.",
     "event": "Copernicus at your event?",
-    "eventBody": "For a special order, we can temporarily link a QR code on the label to your programme or a message for your guests.",
+    "eventBody": "Planning a festival, conference or party? For a special order, we can temporarily link a QR code on the label to your programme or a welcome video.",
     "eventAction": "Tell us about your event"
   },
   "Manifest": {
@@ -470,21 +463,30 @@
     "description": "Why we share the Copernicus Beer brand and recipe, make decisions together and put 24 conversation starters on the label.",
     "question": "What if drinking beer could make the world a better place?",
     "toast": "Huzzah! Let’s drink to this.",
-    "lead": "Every euro you spend is a choice. That choice helps shape the world around you, even when you order a beer.",
-    "aim": "With Copernicus Beer we want to help build a world where money and power are shared more fairly. Too often the profits go to a fortunate few. We want to make fair agreements so that everyone who does the work shares in the rewards.",
+    "lead": "Every euro you spend helps shape the world around you. That includes the ones you spend on beer.",
+    "aim": "We think money and power could be shared more fairly. For us, that starts with asking who owns a business, who makes the decisions and who gets to share in the profits.",
+    "experiment": "With Copernicus Beer, we want to show how a group of people can share all three.",
     "aside": "And in the meantime, we’ll make sure there’s enough beer for everyone.",
-    "why": "Why decentralisation?",
-    "wealth": "You only have to open a newspaper to see how unevenly the world’s wealth is distributed. When ownership is concentrated in a few hands, power tends to follow. People outside that small circle have less and less say in decisions that affect their lives.",
-    "privacy": "That leaves us with less freedom to make our own choices. Take privacy. How much control do you really have when a handful of companies decide what happens to your personal information?",
-    "tech": "New technology makes it easier to share ownership among many people and keep track of who gets a say. That’s what decentralisation means to us. The technology is still young, but it’s ready for us to try. The more people experiment with it, the faster we learn from one another.",
+    "why": "Who owns the world?",
+    "wealth": "People who own a lot tend to have a lot of say in how the rest of us live.",
+    "privacy": "Take privacy. A handful of companies know where we go, what we buy, who we talk to and what we watch. How much say do we have in any of that?",
+    "ownership": "We think more people should own a share of the things they use every day. That way, they get a say in what happens to them and a share of what they earn. That’s what excites us about decentralisation.",
+    "now": "Why technology?",
+    "tech": "Two people can decide what to brew over a beer at the bar. It’s trickier with 24 owners, especially when some of us are on the other side of the country.",
+    "disagree": "That’s why we try out new technology. Can everyone read a proposal, suggest changes and vote on it? Six months later, can we still find out why we chose that particular brewer?",
+    "learn": "The real test is whether we can run a beer brand together without the same few people always having the final say.",
     "beer": "So why beer?",
-    "friends": "Because when you find a really good beer, you want your friends to try it. And once you’re sitting around a table together, you can have a good conversation about who owns what’s on the table.",
-    "network": "We call this expanding the beer‑2‑beer network.",
-    "label": "That’s why there are 24 QR codes on our label. Behind each one is a question or an idea to get you talking about money, power or what people can do together.",
-    "practice": "We’re trying it ourselves.",
-    "share": "We share ownership of Copernicus Beer with a community of beer drinkers curious about decentralisation. The brand and the recipe belong to us together. Any of us can take that recipe to a local brewer. That way, the same beer can be brewed in different places.",
-    "decide": "Every owner can make a proposal. What should we brew, when, where and how much? How do we raise the money for the next batch? What should the label look like? How do we get the beer to your local bar and what should it cost?",
-    "end": "We decide all of that together. And now that we’re sitting around the same table, we’d love to hear what you think."
+    "reason": "Because we like beer.",
+    "friends": "And when you find a good beer, you want your friends to try it. By the time they ask why on earth there are 24 QR codes on the label, you’re already talking about shared ownership.",
+    "network": "That’s how our beer‑2‑beer network grows.",
+    "practice": "How does it work?",
+    "share": "The 24 of us own the Copernicus Beer brand and the recipe together. Any of us can suggest an idea for the next batch.",
+    "decide": "We decide together what to brew, how much to make and what to charge. We also decide what goes on the label, how to get the beer to your local bar and how to pay for the next batch.",
+    "local": "Any of us can take the recipe to a local brewer. That means we can brew the same beer in different parts of the world.",
+    "end": "Our first batch was just 21 litres. We’ve brewed twelve batches so far, including a barley wine aged in a whisky cask and our own 0.0.",
+    "codes": "24 owners, 24 QR codes",
+    "label": "We each have a spot on the label. Some of us share an idea, others ask a question or point you to something worth reading.",
+    "conversation": "One thing we all agree on is that a good beer goes well with a good conversation. Here’s a question to get us started."
   },
   "Form": {
     "name": "Name",

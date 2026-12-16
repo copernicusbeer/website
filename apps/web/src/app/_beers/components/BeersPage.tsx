@@ -1,5 +1,6 @@
 import type { Locale } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
+import Image from 'next/image';
 
 import BeerBottle from '@/app/_beers/components/BeerBottle';
 import Ingredients from '@/app/_beers/components/Ingredients';
@@ -38,7 +39,7 @@ const BeersPage = async ({ locale }: { locale: Locale }) => {
           >
             <div className="enter-copy self-end compact:self-stretch">
               <Typography as="div" variant="caption">
-                American IPA · {t('Beers.strength')} · 33 cl
+                American IPA · {t('Beers.strength')} · 33 cl · {t('Beers.ipa')}
               </Typography>
               <Typography
                 as="h2"
@@ -51,7 +52,7 @@ const BeersPage = async ({ locale }: { locale: Locale }) => {
             <IpaPair image={t('Beers.image')} />
             <div className="enter-copy self-start">
               <Typography as="p" variant="bodyMd" className="m-0 max-w-[35ch]">
-                {t('Beers.taste')} {t('Beers.ipa')}.
+                {t('Beers.taste')}
               </Typography>
 
               <div className="mt-6 flex flex-wrap items-center gap-4 text-base font-bold tracking-normal">
@@ -59,7 +60,16 @@ const BeersPage = async ({ locale }: { locale: Locale }) => {
                   {t('Pages.order.title')}
                 </ExternalButton>
                 <TextLink direction="external" href="https://untp.beer/aaK7a">
-                  {t('Beers.reviews')}
+                  <span className="flex items-center gap-2">
+                    <Image
+                      src="/images/untappd.svg"
+                      width={22}
+                      height={22}
+                      alt=""
+                      unoptimized
+                    />
+                    {t('Beers.reviews')}
+                  </span>
                 </TextLink>
               </div>
               <Ingredients locale={locale} beer="ipa" />

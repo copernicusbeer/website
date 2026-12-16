@@ -32,6 +32,8 @@ const VenuesPage = async ({ locale }: { locale: Locale }) => {
         <VenueMap
           copy={{
             join: t('Pages.venues.join'),
+            invite: t('Pages.venues.invite'),
+            actionContact: t('Pages.venues.actionContact'),
             contact: '/' + locale + '/contact/',
             country: t('Pages.venues.label'),
             back: t('Pages.venues.back'),

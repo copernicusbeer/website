@@ -14,6 +14,8 @@ import towns from '@/app/_venues/data/towns';
 interface Props {
   copy: {
     join: string;
+    invite: string;
+    actionContact: string;
     contact: string;
     country: string;
     back: string;
@@ -221,7 +223,11 @@ const VenueMap = ({ copy }: Props) => {
           />
         )}
         <div className="mt-8 border-0 border-t border-solid border-ink/25 pt-5 text-base">
-          <TextLink href={copy.contact}>{copy.join}</TextLink>
+          <Typography as="h2" variant="headingSm">
+            {copy.join}
+          </Typography>
+          <p className="my-3 max-w-[38ch]">{copy.invite}</p>
+          <TextLink href={copy.contact}>{copy.actionContact}</TextLink>
         </div>
       </div>
     </>

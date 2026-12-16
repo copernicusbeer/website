@@ -1,0 +1,51 @@
+.info-page:has(> .manifest) {
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .manifest-globe {
+    animation: orbit-sway 9s ease-in-out infinite alternate;
+  }
+
+  .manifest-globe > image {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: globe-turn 18s ease-in-out infinite alternate;
+  }
+
+  @supports (animation-timeline: view()) {
+    .manifest-globe,
+    .manifest .portrait-orbit {
+      animation: orbit-pass linear both;
+      animation-timeline: view();
+    }
+
+    .manifest-globe > image {
+      animation: globe-turn linear both;
+      animation-timeline: view();
+    }
+  }
+}
+
+@keyframes orbit-pass {
+  from {
+    rotate: -18deg;
+    scale: 0.88;
+  }
+  45% {
+    scale: 1;
+  }
+  to {
+    rotate: 18deg;
+    scale: 1;
+  }
+}
+
+@keyframes globe-turn {
+  from {
+    rotate: 20deg;
+  }
+  to {
+    rotate: -35deg;
+  }
+}

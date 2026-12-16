@@ -19,7 +19,7 @@
     "label": "Het etiket",
     "main": "Hoofdnavigatie",
     "manifest": "Lees ons manifest",
-    "contributions": "Ontdek de 24 bijdragen"
+    "contributions": "Bekijk de 24 bijdragen"
   },
   "Hero": {
     "brand": "Eén biermerk.",
@@ -31,38 +31,33 @@
       "eyebrow": "01 / Ons verhaal",
       "heading": "Kan bier",
       "continuation": "de wereld veranderen?",
-      "intro": "Met elke euro die je uitgeeft, maak je een keuze. Ook als je een biertje bestelt. Maar wie bepaalt wat er met die euro gebeurt?",
-      "body": "In Amsterdam begonnen we met een idee. Wat als we het merk delen en daar samen over beslissen?"
+      "body": "Toen we in Amsterdam ons eerste bier brouwden, wilden we iets uitproberen. Wat gebeurt er als je samen een biermerk runt?"
     },
     "collective": {
       "eyebrow": "02 / De eigenaren",
-      "heading": "Wie bepaalt",
-      "continuation": "wat we brouwen?",
-      "intro": "We delen het merk en het recept. Ieder van ons kan met een lokale brouwer een eigen batch maken. We kunnen ook samen brouwen.",
-      "body": "Wat komt er op het etiket? Wat kost een flesje? En wat doen we met de opbrengst? Daar beslissen we samen over."
+      "heading": "Van ons",
+      "continuation": "alle 24.",
+      "body": "Het merk en het recept zijn van ons samen. Ieder van ons kan met dat recept naar een brouwer in de buurt. Als we samen brouwen, beslissen we ook samen wat er op het etiket komt, wat een flesje kost en wat we met de opbrengst doen."
     },
     "ipa": {
       "eyebrow": "03 / Ons bier",
       "heading": "Dit is",
       "continuation": "onze IPA.",
       "specification": "Copernicus IPA · 33 cl · 5,5% vol.",
-      "intro": "Onze IPA is licht van kleur. Je ruikt bloemen en proeft een zachte bitterheid.",
       "action": "Bekijk alle bieren",
-      "body": "Flesje of blikje? Voor allebei gebruiken we hetzelfde recept."
+      "body": "Onze IPA is licht van kleur, met een bloemige geur en een zacht bittertje. Verkrijgbaar in flesjes en blikjes."
     },
     "label": {
       "eyebrow": "04 / Het etiket",
-      "heading": "Waar praten",
-      "continuation": "we over?",
-      "intro": "Op ons etiket staan 24 QR-codes. Scan een QR-code en lees wat een van de eigenaren denkt over geld, macht of samenwerken.",
-      "body": "Zou je anders naar je favoriete biermerk kijken als een stukje ervan van jou was?"
+      "heading": "Waarom 24",
+      "continuation": "QR-codes?",
+      "body": "Iedere eigenaar heeft een eigen QR-code op het etiket. Achter elke code zit een vraag, een idee of een verhaal. Scan er eens eentje als je met vrienden aan tafel zit."
     },
     "manifest": {
       "eyebrow": "05 / Ons manifest",
       "heading": "Van wie is",
       "continuation": "de wereld?",
-      "intro": "Wat gebeurt er als meer mensen samen eigenaar zijn? Kunnen we zo geld en macht eerlijker verdelen?",
-      "body": "We beginnen met iets kleins. Een biertje."
+      "body": "Wij denken dat we geld en macht eerlijker kunnen verdelen als meer mensen samen eigenaar zijn. Met Copernicus Beer proberen we uit hoe dat werkt."
     }
   },
   "Drink": {
@@ -82,12 +77,12 @@
   "Beers": {
     "title": "Onze bieren",
     "summary": "Ontdek onze IPA in flesjes en blikjes, onze 0.0 en ons jubileumbier Devil’s Share.",
-    "ipa": "Voor flesjes en blikjes gebruiken we hetzelfde recept",
-    "taste": "Onze IPA is licht van kleur, ruikt naar bloemen en smaakt licht bitter.",
+    "ipa": "Flesje & blikje",
+    "taste": "Met deze IPA begon het allemaal. Onze eerste batch in Amsterdam was maar 20 liter. Het is een lichtgekleurd bier met een bloemige geur en een zacht bittertje in de afdronk.",
     "reviews": "Untappd",
     "image": "Copernicus IPA in een bruin flesje en een wit blikje",
-    "zero": "Bij Wentersch in Winterswijk brouwden we onze 0.0 met gerst, tarwe en haver. Die drie granen gebruiken we ook voor onze IPA.",
-    "special": "Voor ons jubileum lieten we deze barley wine rijpen in het eikenhouten vat van The Devil’s Share Genesis, een 14 jaar oude single malt van Linkwood. We vulden er 666 flesjes mee.",
+    "zero": "Onze 0.0 is gebaseerd op het recept van onze IPA. Je herkent de bloemige geur en het zachte bittertje, met minder dan 0,5% alcohol.",
+    "special": "Voor ons jubileum brouwden we samen met The Devil’s Share een barley wine. Die rijpte in het eikenhouten vat van Genesis, hun 14 jaar oude single malt van Linkwood. We vulden er precies 666 flesjes mee.",
     "source": "Proefnotitie uit",
     "bottle": "Flesje",
     "strength": "5,5% vol.",
@@ -125,18 +120,20 @@
     "venues": {
       "label": "Nederland",
       "title": "Waar drink je ’m?",
-      "intro": "Kies een plaats om in te zoomen.",
+      "intro": "Kies een stad op de kaart.",
       "action": "Route",
-      "back": "Heel Nederland",
+      "back": "Terug naar de kaart",
       "zoom": "Bekijk de kaart van {city}",
       "count": "{count, plural, one {# locatie} other {# locaties}}",
       "local": "{city} · {count, plural, one {# locatie} other {# locaties}}",
-      "join": "Ook Copernicus schenken?"
+      "join": "Copernicus in jouw café?",
+      "invite": "We zoeken cafés en bierwinkels die ons bier willen verkopen. Lijkt je dat wat?",
+      "actionContact": "Neem contact op"
     },
     "order": {
       "label": "Bestellen en ophalen",
       "title": "Bestellen",
-      "intro": "Kies je bier. Geef aan waar je het wilt ophalen. De verkoper laat je per e-mail weten wat er op voorraad is en hoe je kunt betalen."
+      "intro": "Kies je bier en waar je het wilt ophalen. Een van onze eigenaren mailt je wat er op voorraad is en hoe je kunt betalen."
     },
     "privacy": {
       "label": "Copernicus Beer",
@@ -164,8 +161,8 @@
     },
     "qr": {
       "label": "Copernicus Beer",
-      "title": "24 codes. 24 perspectieven.",
-      "intro": "De eigenaren van Copernicus delen het etiket. Achter elke QR-code vind je een vraag, een citaat of een idee om samen over te praten."
+      "title": "24 eigenaren op één etiket.",
+      "intro": "Ieder van ons heeft een eigen plek op het etiket. Draai de fles en kies een QR-code om te zien wat die eigenaar met je wil delen."
     },
     "about": {
       "title": "Over ons"
@@ -248,23 +245,23 @@
     "question": "Waarom",
     "subject": "Copernicus?",
     "lead": "Copernicus liet zien dat de aarde om de zon draait. In Amsterdam vroegen we ons af waarom een biermerk om één eigenaar zou moeten draaien.",
-    "origin": "Wie zit er aan tafel?",
-    "holders": "We delen het merk en het recept. Er zijn {count} digitale eigendomsbewijzen. We noemen ze NFT’s. Elke eigenaar kan voorstellen doen en meebeslissen.",
-    "why": "Samen vormen we een DAO, een groep die zichzelf bestuurt. Hoeveel van de opbrengst steken we in de volgende batch? Daar beslissen we samen over.",
-    "principle": "Van idee tot bier",
-    "proposal": "Iemand stelt iets voor",
-    "propose": "Stel, je wilt onze IPA in je eigen stad laten brouwen. Welke brouwer zou je vragen?",
+    "origin": "Hoe delen we het eigendom?",
+    "holders": "Het merk en het recept zijn van ons alle {count}. Ieder van ons kan een voorstel doen en stemmen over de plannen van de anderen.",
+    "why": "Hoe zorg je dat iedereen kan meebeslissen, ook als je niet met z’n allen aan tafel zit? Daarvoor proberen we nieuwe technologie uit. We zoeken bijvoorbeeld manieren om samen aan een voorstel te werken en later terug te vinden wat we hebben afgesproken.",
+    "principle": "Zelf een batch brouwen",
+    "proposal": "Je kiest een brouwer",
+    "propose": "Als eigenaar kun je met ons recept en etiket naar een brouwer bij jou in de buurt.",
     "decision": "We beslissen samen",
     "decide": "Brouwen we samen, dan kiezen we de brouwer, bepalen we de prijs en ontwerpen we het etiket.",
-    "brewing": "We brouwen lokaal",
-    "solo": "Je kunt als eigenaar ook zelf met ons recept en etiket naar een lokale brouwer stappen.",
-    "progress": "Samen gebrouwen in {batch} batches",
-    "total": "liter bier in totaal",
+    "brewing": "Je brouwt lokaal",
+    "solo": "Samen met de brouwer spreek je af wanneer en hoeveel je brouwt.",
+    "progress": "{batch} batches",
+    "total": "liter bier",
     "milestone": "Onze eerste batch was 20 liter. In {batch} batches hebben we {litres, number} liter gebrouwen.",
-    "brew": "Nog één",
-    "recipe": "proefje.",
+    "brew": "Hoe het",
+    "recipe": "begon",
     "batch": "Onze eerste batch was maar 20 liter. Voor de tweede schakelden we een brouwerij in. Binnen een paar weken was de IPA op.",
-    "can": "Bij batch vijf probeerden we iets nieuws. Hoe smaakt dezelfde IPA uit een blikje in plaats van een flesje?",
+    "can": "Bij de vijfde batch ging onze IPA voor het eerst in blik.",
     "today": "Voor ons jubileum maakten we samen met The Devil’s Share een vatgerijpte barley wine. En voor batch twaalf brouwden we onze 0.0.",
     "network": "Waar praten we over?",
     "codes": "Op ons etiket staan 24 QR-codes. Elke QR-code leidt naar een vraag, een citaat of een idee van een van de eigenaren.",
@@ -398,10 +395,10 @@
       "prompt": "Zou je een vriend geld lenen op een handdruk?"
     },
     "23": {
-      "title": "Kennismaken met Web3",
-      "question": "Een idee achter Web3 is dat je samen eigenaar kunt zijn van de diensten die je online gebruikt. Hoe werkt zoiets bij een biermerk?",
-      "prompt": "Wie betaalt er mee als de volgende batch duurder uitvalt?",
-      "context": "Bij Copernicus delen we het merk en het recept. In een openbaar digitaal register, de blockchain, kun je zien wanneer een eigendomsbewijs (NFT) van eigenaar wisselt. Maar als de brouwer meer moet rekenen, moeten we nog steeds samen beslissen. Leggen we zelf bij of maken we het bier duurder?"
+      "title": "Wie betaalt het verschil?",
+      "question": "Stel, de brouwer belt. De volgende batch wordt duurder. Leggen we als eigenaren zelf bij of vragen we meer voor een flesje?",
+      "prompt": "Wat mag een biertje kosten?",
+      "context": "Bij Copernicus kunnen alle 24 eigenaren een voorstel doen. Wat zou jij de anderen voorstellen?"
     },
     "24": {
       "title": "Een zwerm spreeuwen",
@@ -410,24 +407,20 @@
     }
   },
   "Owners": {
-    "all": "Alle bijdragen",
+    "all": "Alle QR-codes",
     "next": "Volgende bijdrage",
-    "chain": "Bekijk NFT op Etherscan",
     "previous": "Vorige bijdrage",
     "rotateLeft": "Draai naar links",
     "rotateRight": "Draai naar rechts",
     "hint": "Sleep om te draaien · Tik op een QR-code",
-    "minted": "Uitgegeven",
-    "received": "Overgedragen",
-    "history": "Eigenaarschap en NFT-geschiedenis",
-    "how": "Hoe werkt het eigenaarschap?",
-    "explanation": "Bij elke QR-code hoort een digitaal eigendomsbewijs. Dat noemen we een NFT. De 24 eigenaren delen het merk en het recept. Elke eigenaar kan een batch laten brouwen en voorstellen doen over de prijs, het etiket en de distributie.",
-    "explanationLabel": "Elke eigenaar heeft een plek op het etiket voor een eigen bijdrage. Bij elke bijdrage zie je wanneer de bijbehorende NFT van eigenaar is gewisseld.",
-    "random": "Andere vraag",
+    "how": "Wie is er eigenaar?",
+    "explanation": "Copernicus Beer is van ons alle 24. Ieder van ons kan een eigen batch laten brouwen. Over de prijs, het etiket en waar we het bier verkopen, beslissen we samen.",
+    "explanationLabel": "Op het etiket heeft iedereen een eigen QR-code. Wat je daarachter leest, kiest de eigenaar zelf.",
+    "random": "Nog een vraag",
     "share": "Deel deze vraag",
     "copied": "Link gekopieerd",
     "copy": "Kopieer deze link",
-    "contact": "Praat met ons mee"
+    "contact": "Stuur ons je idee"
   },
   "Order": {
     "beer": "Kies je bier",
@@ -445,12 +438,12 @@
     "invalid": "Controleer je gegevens en aantallen.",
     "error": "We konden je aanvraag niet versturen. Probeer het later opnieuw of stuur ons een e-mail.",
     "success": "Bedankt voor je aanvraag!",
-    "followup": "De verkoper laat je per e-mail weten welk bier er op voorraad is, hoe je kunt betalen en wanneer je het kunt ophalen.",
+    "followup": "Een van onze eigenaren mailt je welk bier er op voorraad is, hoe je kunt betalen en wanneer je het kunt ophalen.",
     "total": "Totaal",
     "deposit": "Statiegeld",
     "subtotal": "Bier",
     "collect": "Ophalen in {town}",
-    "pickupInfo": "Je aanvraag is vrijblijvend. De verkoper neemt per e-mail contact met je op om het ophalen af te spreken. Neem je identiteitsbewijs mee als je je bier ophaalt."
+    "pickupInfo": "Je aanvraag is vrijblijvend. Neem je identiteitsbewijs mee als je je bier komt ophalen."
   },
   "Contact": {
     "title": "Contact",
@@ -462,29 +455,38 @@
     "invalid": "Controleer je naam, e-mailadres en bericht.",
     "error": "We konden je bericht niet versturen. Probeer het later opnieuw of stuur ons een e-mail.",
     "event": "Copernicus op je evenement?",
-    "eventBody": "Voor een speciale bestelling kunnen we tijdelijk een QR-code op het etiket koppelen aan je programma of een boodschap voor je gasten.",
+    "eventBody": "Organiseer je een festival, congres of feest? Voor een speciale bestelling kunnen we een QR-code op het etiket tijdelijk laten verwijzen naar je programma of een welkomstvideo.",
     "eventAction": "Vertel ons over je evenement"
   },
   "Manifest": {
     "title": "Ons manifest",
     "description": "Waarom we het merk en het recept van Copernicus Beer delen, samen beslissen en met 24 QR-codes een gesprek beginnen.",
-    "question": "Wat als je met bier drinken de wereld een beetje beter kon maken?",
+    "question": "Wat als je met bier drinken de wereld een beetje beter kon maken?",
     "toast": "Huzzah! Daar drinken we op.",
-    "lead": "Met elke euro die je uitgeeft, maak je een keuze. En daarmee bepaal je voor een deel hoe de wereld eruitziet. Ook als je een biertje bestelt.",
-    "aim": "We willen geld en macht eerlijker verdelen. Nu gaat de winst vaak naar een kleine groep. Bij Copernicus Beer willen we dat iedereen die meewerkt, deelt in wat dat oplevert.",
+    "lead": "Met elke euro die je uitgeeft, bepaal je een beetje hoe de wereld eruitziet. Ook met de euro’s die je aan een biertje besteedt.",
+    "aim": "Wij vinden dat geld en macht eerlijker verdeeld kunnen worden. Dat begint wat ons betreft bij de vraag van wie een bedrijf is, wie er beslissingen neemt en wie er uiteindelijk aan verdient.",
+    "experiment": "Met Copernicus Beer willen we laten zien hoe je dat anders kunt organiseren.",
     "aside": "En ondertussen zorgen we dat er genoeg bier is voor iedereen.",
-    "why": "Waarom decentralisatie?",
-    "wealth": "Sla de krant open en je ziet hoe ongelijk de rijkdom in de wereld verdeeld is. Wie veel bezit, krijgt vaak ook veel te zeggen. Wie ver van die macht af staat, heeft steeds minder invloed op beslissingen die hem of haar wel degelijk raken.",
-    "privacy": "Dat gaat ook over de vrijheid om je eigen keuzes te maken. Hoeveel heb je bijvoorbeeld nog over je privacy te zeggen als een handvol bedrijven bepaalt wat er met je gegevens gebeurt?",
-    "tech": "Nieuwe technologie maakt het makkelijker om eigendom over veel mensen te verdelen en samen bij te houden wie waarover mag beslissen. Dat noemen we decentralisatie. De techniek staat nog in de kinderschoenen. Juist daarom willen we ermee aan de slag. Hoe meer mensen iets uitproberen, hoe sneller we van elkaar leren.",
+    "why": "Van wie is de wereld?",
+    "wealth": "Wie veel bezit, heeft vaak ook veel te zeggen. En wie veel te zeggen heeft, bepaalt voor een groot deel hoe de rest van ons leeft.",
+    "privacy": "Neem onze privacy. Een handvol bedrijven weet waar we zijn, wat we kopen, met wie we praten en waar we naar kijken. Hoeveel hebben we daar zelf nog over te zeggen?",
+    "ownership": "Wij denken dat het gezonder is als meer mensen eigenaar zijn van de dingen die ze dagelijks gebruiken. Dan kunnen ze meebeslissen over wat ermee gebeurt en delen ze mee in wat het oplevert. Daarom zijn we zo enthousiast over decentralisatie.",
+    "now": "Waarom technologie?",
+    "tech": "Met z’n tweeën kun je aan de bar afspreken wat je gaat brouwen. Met 24 eigenaren wordt dat al lastiger. Zeker als een deel van de groep aan de andere kant van het land zit.",
+    "disagree": "Daarom proberen we nieuwe technologie uit. Kan iedereen een voorstel lezen, er iets aan veranderen en erover stemmen? Kun je een halfjaar later nog terugvinden waarom we voor die ene brouwer kozen?",
+    "learn": "Voor ons is dat de proef op de som. Kunnen we samen een biermerk runnen zonder dat steeds dezelfde mensen de knopen doorhakken?",
     "beer": "En waarom dan bier?",
-    "friends": "Omdat je een goed biertje aan je vrienden wilt laten proeven. En omdat je aan tafel heel goed met elkaar kunt praten over wie de eigenaar is van wat er op tafel staat.",
-    "network": "Zo breiden we ons beer‑2‑beer-netwerk uit.",
-    "label": "Daarom staan er 24 QR-codes op ons etiket. Elke QR-code geeft je iets om over te praten. Over geld, over macht of over hoe je samen iets voor elkaar krijgt.",
-    "practice": "We proberen het zelf.",
-    "share": "We delen het eigendom van Copernicus Beer met een groep bierdrinkers die nieuwsgierig zijn naar decentralisatie. Het merk en het recept zijn van ons samen. Met dat recept kan ieder van ons bij een brouwer in de buurt terecht. Zo kan hetzelfde bier op verschillende plekken worden gebrouwen.",
-    "decide": "Iedere eigenaar kan een voorstel doen. Wat gaan we brouwen, wanneer, waar en hoeveel? Hoe komen we aan het geld voor de volgende batch? Hoe moet het etiket eruitzien? Hoe krijgen we het bier bij jou in het café en wat mag het kosten?",
-    "end": "Over al die vragen beslissen we samen. En nu we toch met elkaar aan tafel zitten, zijn we ook benieuwd naar jouw antwoord."
+    "reason": "Omdat we graag bier drinken.",
+    "friends": "En omdat je een goed biertje aan je vrienden wilt laten proeven. Als ze vervolgens vragen waarom er in hemelsnaam 24 QR-codes op het etiket staan, hebben we het eerste gesprek over gedeeld eigenaarschap al te pakken.",
+    "network": "Zo groeit ons beer‑2‑beer-netwerk.",
+    "practice": "Hoe doen we dat?",
+    "share": "Copernicus Beer heeft 24 eigenaren. Het merk en het recept zijn van ons samen. Ieder van ons kan een idee voor de volgende batch aan de groep voorleggen.",
+    "decide": "We bepalen samen welk bier we brouwen, hoeveel we ervan maken en wat het mag kosten. Ook over het etiket, de distributie en de financiering van een nieuwe batch beslissen we samen.",
+    "local": "Iedere eigenaar kan bovendien met ons recept naar een brouwer in de buurt. Zo kunnen we hetzelfde bier op verschillende plekken in de wereld laten brouwen.",
+    "end": "Onze eerste batch was 21 liter. Inmiddels hebben we twaalf batches gebrouwen, waaronder een barley wine die op een whiskyvat heeft gerijpt en onze eigen 0.0.",
+    "codes": "24 eigenaren, 24 QR-codes",
+    "label": "Iedere eigenaar heeft een eigen plek op het etiket. De een deelt een idee, de ander stelt een vraag of verwijst je naar iets wat de moeite van het lezen waard is.",
+    "conversation": "Waar we het in ieder geval over eens zijn, is dat een goed gesprek prima samengaat met een goed biertje. Dus laten we er vast eentje beginnen."
   },
   "Form": {
     "name": "Naam",

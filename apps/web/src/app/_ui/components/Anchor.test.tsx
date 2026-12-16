@@ -3,7 +3,7 @@ import { expect, it } from 'vitest';
 
 import Anchor from './Anchor';
 
-it.each(['https://etherscan.io', 'http://example.org', '//example.org'])(
+it.each(['https://example.org', 'http://example.org', '//example.org'])(
   'opens %s in a separate tab',
   (href) => {
     const html = renderToStaticMarkup(<Anchor href={href}>Link</Anchor>);

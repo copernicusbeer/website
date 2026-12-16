@@ -134,28 +134,6 @@
     transition: none;
   }
 }
-.timeline li:before,
-.timeline li:after {
-  content: '';
-  position: absolute;
-  left: 5px;
-  top: 50%;
-  height: 100%;
-  width: 1px;
-  background: var(--ink);
-}
-.timeline li:last-child:before {
-  display: none;
-}
-.timeline li:after {
-  height: 9px;
-  width: 9px;
-  translate: -4px -50%;
-  border-radius: 100%;
-}
-.timeline li:last-child:after {
-  background: var(--cap);
-}
 .label-window {
   transform: rotate(7deg);
 }

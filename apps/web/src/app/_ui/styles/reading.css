@@ -1,0 +1,49 @@
+@media (prefers-reduced-motion: no-preference) {
+  .owner-system svg {
+    animation: orbit-sway 9s ease-in-out infinite alternate;
+  }
+  .portrait-orbit {
+    animation: orbit-sway 8s ease-in-out infinite alternate;
+  }
+  @supports (animation-timeline: view()) {
+    .photo-pan {
+      animation: photo-pan linear both;
+      animation-timeline: view();
+    }
+    .about section:not(:first-child) p,
+    .manifest :is(h2, p):not(.enter-copy) {
+      animation: reading linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    .manifest :is(h2, p):not(.enter-copy) {
+      animation-range: cover 0% cover 18%;
+    }
+  }
+}
+@keyframes orbit-sway {
+  from {
+    rotate: -6deg;
+  }
+  to {
+    rotate: 8deg;
+  }
+}
+@keyframes photo-pan {
+  from {
+    transform: translateY(-3%) scale(1.07);
+  }
+  to {
+    transform: translateY(3%) scale(1.07);
+  }
+}
+@keyframes reading {
+  from {
+    opacity: 0.72;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

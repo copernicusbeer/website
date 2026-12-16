@@ -43,12 +43,18 @@ const OrbitHalf = ({ front }: { front: boolean }) => (
   </g>
 );
 
-const ManifestOrbit = () => (
+const ManifestOrbit = ({
+  className,
+  id
+}: {
+  className: string;
+  id?: string;
+}) => (
   <svg
-    id="manifest-orbit"
+    id={id}
     aria-hidden="true"
     viewBox="-270 -230 540 460"
-    className="pointer-events-none absolute top-[54%] left-[28%] size-[min(49vw,78svh)] -translate-1/2 fill-current compact:static compact:mb-2 compact:max-h-[91vw] compact:min-h-0 compact:w-[109%] compact:flex-1 compact:translate-x-0 compact:translate-y-0 compact:self-center low:absolute low:mb-0 low:size-[min(38vw,68svh)] low:-translate-1/2"
+    className={className}
   >
     <OrbitHalf front={false} />
     <image

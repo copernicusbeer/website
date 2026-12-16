@@ -4,10 +4,10 @@ import storyStyles from '@/app/_landing/styles/storyStyles';
 import type LandingProps from '@/app/_landing/types/LandingProps';
 import Button from '@/app/_ui/components/Button/Button';
 import ExternalButton from '@/app/_ui/components/Button/ExternalButton';
+import ManifestOrbit from '@/app/_ui/components/ManifestOrbit';
 import Typography from '@/app/_ui/components/Typography/Typography';
 import twMerge from '@/app/_ui/utils/twMerge';
 
-import ManifestOrbit from './ManifestOrbit';
 import StoryScene from './StoryScene';
 
 type StoryChapterProps = LandingProps & {
@@ -36,7 +36,12 @@ const StoryChapter = async (props: StoryChapterProps) => {
           'justify-end compact:flex-col compact:justify-center compact:pt-24 low:flex-row low:justify-end low:pt-14'
       )}
     >
-      {id === 'manifest' && <ManifestOrbit />}
+      {id === 'manifest' && (
+        <ManifestOrbit
+          id="manifest-orbit"
+          className="pointer-events-none absolute top-[54%] left-[28%] size-[min(49vw,78svh)] -translate-1/2 fill-current compact:static compact:mb-2 compact:max-h-[91vw] compact:min-h-0 compact:w-[109%] compact:flex-1 compact:translate-x-0 compact:translate-y-0 compact:self-center low:absolute low:mb-0 low:size-[min(38vw,68svh)] low:-translate-1/2"
+        />
+      )}
       <article className={storyStyles.CHAPTER_ARTICLE}>
         <Typography as="small" variant="chapter">
           {t(`Chapters.${id}.eyebrow`)}
@@ -55,9 +60,6 @@ const StoryChapter = async (props: StoryChapterProps) => {
             {t('Chapters.ipa.specification')}
           </small>
         )}
-        <Typography as="p" variant="bodySm" className={paragraph}>
-          {t(`Chapters.${id}.intro`)}
-        </Typography>
         <Typography as="p" variant="bodySm" className={paragraph}>
           {t(`Chapters.${id}.body`)}
         </Typography>

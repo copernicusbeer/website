@@ -11,7 +11,6 @@ import twMerge from '@/app/_ui/utils/twMerge';
 
 import LabelExplorer from './LabelExplorer';
 import OwnerContribution from './OwnerContribution';
-import OwnerDetails from './OwnerDetails';
 import OwnerList from './OwnerList';
 import OwnerNavigation from './OwnerNavigation';
 import QuestionActions from './QuestionActions';
@@ -136,9 +135,6 @@ const OwnerPage = async ({ locale, entry }: Props) => {
         {entry && (
           <>
             <OwnerContribution entry={entry} locale={locale} />
-            <div className="mx-auto max-w-3xl">
-              <OwnerDetails locale={locale} owner={entry.defaultOwner} />
-            </div>
             <OwnerNavigation locale={locale} index={index} />
           </>
         )}
