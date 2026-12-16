@@ -29,17 +29,17 @@
   "Chapters": {
     "ipa": {
       "eyebrow": "01 / Our beer",
-      "heading": "Our",
-      "continuation": "IPA.",
+      "heading": "This is",
+      "continuation": "our IPA.",
       "specification": "Copernicus IPA · 33 cl · 5.5% vol.",
       "action": "See all beers",
       "body": "Our IPA is pale, with a floral aroma and a gently bitter finish. It comes in bottles and cans. Take a closer look and you might notice something about the label."
     },
     "label": {
       "eyebrow": "02 / The label",
-      "heading": "Why 24",
-      "continuation": "QR codes?",
-      "body": "Because there are 24 of us. Each owner has a spot on the label. Scan a code and you’ll find a question, an idea or a story from one of us. Something to talk about over a beer."
+      "heading": "One QR code",
+      "continuation": "per owner.",
+      "body": "All 24 of us have a spot on the label. Scan a code and you’ll find a question, an idea or a story from one of us. Something to talk about over a beer."
     },
     "story": {
       "eyebrow": "03 / Our story",
@@ -49,15 +49,15 @@
     },
     "collective": {
       "eyebrow": "04 / The owners",
-      "heading": "Who gets",
-      "continuation": "to brew?",
-      "body": "Any of us. We share the brand and the recipe, so each of us can take the recipe to a local brewer and have a batch made. Sometimes we go it alone, sometimes a few of us team up. Together we decide what to charge and how to split the proceeds."
+      "heading": "We decide",
+      "continuation": "together.",
+      "body": "We share the brand and the recipe. Any of us can have a batch brewed or put forward a proposal, like a new price for a bottle. We try out new technology so we can discuss proposals and vote even when we’re miles apart."
     },
     "manifest": {
       "eyebrow": "05 / Our manifesto",
-      "heading": "Can beer",
-      "continuation": "change the world?",
-      "body": "Every euro you spend helps shape the world around you. What if more people owned a share of the brands they use every day? Could we spread money and power more fairly that way? We started Copernicus Beer to find out."
+      "heading": "Sharing wealth",
+      "continuation": "and power more fairly.",
+      "body": "Every euro you spend helps shape the world around you. What if you owned a share of your favourite brand? We started Copernicus Beer to find out whether decentralisation could help spread money and power more fairly."
     }
   },
   "Drink": {

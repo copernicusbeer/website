@@ -29,17 +29,17 @@
   "Chapters": {
     "ipa": {
       "eyebrow": "01 / Ons bier",
-      "heading": "Onze",
-      "continuation": "IPA.",
+      "heading": "Dit is",
+      "continuation": "onze IPA.",
       "specification": "Copernicus IPA · 33 cl · 5,5% vol.",
       "action": "Bekijk alle bieren",
       "body": "Onze IPA is licht van kleur, ruikt naar bloemen en heeft een zacht bittertje in de afdronk. Je vindt ’m in flesjes en blikjes. En als je goed kijkt, valt je misschien iets op aan het etiket."
     },
     "label": {
       "eyebrow": "02 / Het etiket",
-      "heading": "Waarom 24",
-      "continuation": "QR-codes?",
-      "body": "Omdat we 24 eigenaren hebben. Ieder van ons heeft een eigen plek op het etiket. Scan een code en je vindt een vraag, een idee of een verhaal van een van ons. Iets om samen over te praten terwijl je je biertje drinkt."
+      "heading": "Een QR-code",
+      "continuation": "per eigenaar.",
+      "body": "Alle 24 eigenaren hebben een eigen plek op het etiket. Scan een van de codes en je vindt een vraag, een idee of een verhaal van een van ons. Iets om samen over te praten bij een biertje."
     },
     "story": {
       "eyebrow": "03 / Ons verhaal",
@@ -49,15 +49,15 @@
     },
     "collective": {
       "eyebrow": "04 / De eigenaren",
-      "heading": "Wie mag er",
-      "continuation": "brouwen?",
-      "body": "Iedereen die mede-eigenaar is. We delen het merk en het recept, dus ieder van ons kan naar een brouwer in de buurt om een eigen batch te laten maken. Soms doen we dat alleen, soms met een paar anderen. Over de prijs en de verdeling van de opbrengst beslissen we samen."
+      "heading": "We beslissen",
+      "continuation": "samen.",
+      "body": "We delen het merk en het recept. Ieder van ons kan een batch laten brouwen of een voorstel doen, bijvoorbeeld over de prijs van een flesje. We proberen nieuwe technologie uit om ook op afstand samen te overleggen en te stemmen."
     },
     "manifest": {
       "eyebrow": "05 / Ons manifest",
-      "heading": "Kan bier",
-      "continuation": "de wereld veranderen?",
-      "body": "Met elke euro die je uitgeeft, bepaal je een beetje hoe de wereld eruitziet. Wat als meer mensen eigenaar waren van de merken die ze dagelijks gebruiken? Zouden we geld en macht dan eerlijker kunnen verdelen? Met Copernicus Beer proberen we dat uit."
+      "heading": "Geld en macht",
+      "continuation": "eerlijker verdelen.",
+      "body": "Met elke euro die je uitgeeft, bepaal je een beetje hoe de wereld eruitziet. Wat als je mede-eigenaar was van je favoriete merk? Met Copernicus Beer onderzoeken we of decentralisatie helpt om geld en macht eerlijker te verdelen."
     }
   },
   "Drink": {
