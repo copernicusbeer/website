@@ -20,6 +20,15 @@ const proxy = (request: NextRequest) => {
   if (pathname === '/' || hasLocale(routing.locales, segment))
     return localize(request);
 
+  if (/^\/copernicus-x-devilsshare\/?$/.test(pathname)) {
+    const target = request.nextUrl.clone();
+
+    target.pathname = '/beers/';
+    target.hash = 'special';
+
+    return NextResponse.redirect(target, 308);
+  }
+
   const slug = resolvePath(segment);
 
   if (slug === undefined || !/^\/[^/]+\/?$/.test(pathname))

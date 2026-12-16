@@ -97,7 +97,7 @@
   font: 500 0.68em var(--font-mono);
   letter-spacing: 0;
 }
-.owner-row:is(:hover, :focus-visible) :is(small, svg) {
+.owner-row:is(:hover, :focus-visible) svg {
   color: var(--cap);
 }
 .owner-row svg {

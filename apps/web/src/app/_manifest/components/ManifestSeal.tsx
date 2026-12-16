@@ -25,10 +25,7 @@ const ManifestSeal = () => (
       <defs>
         <path id="seal-ring" d="M0 -98a98 98 0 1 1 0 196a98 98 0 1 1 0 -196" />
       </defs>
-      <text
-        fill="var(--stock)"
-        className="font-display text-lg tracking-widest"
-      >
+      <text fill="var(--ink)" className="font-display text-lg tracking-widest">
         <textPath href="#seal-ring" textLength="616">
           {'COPERNICUS BEER ✶ HUZZAH ✶ '.repeat(2)}
         </textPath>

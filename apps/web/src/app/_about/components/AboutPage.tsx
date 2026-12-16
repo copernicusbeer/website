@@ -19,7 +19,7 @@ import '@/app/_about/styles/about.css';
 const AboutPage = async ({ locale }: { locale: Locale }) => {
   const t = await getTranslations({ locale });
   const batch = 12;
-  const litres = 11953;
+  const litres = 12156;
 
   return (
     <>

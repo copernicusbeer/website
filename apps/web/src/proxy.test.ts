@@ -27,6 +27,18 @@ it('redirects every unprefixed address to the selected language and keeps the qu
   }
 });
 
+it('keeps the original collaboration link independent of language choice', () => {
+  const request = new NextRequest(
+    'https://example.com/copernicus-x-devilsshare/?source=label'
+  );
+  const response = proxy(request);
+
+  expect(response.status).toBe(308);
+  expect(response.headers.get('location')).toBe(
+    'https://example.com/beers/?source=label#special'
+  );
+});
+
 it('defaults to Dutch and honors the saved language before the browser language', () => {
   const url = 'https://example.com/beers/';
   const fallback = proxy(new NextRequest(url));
