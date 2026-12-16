@@ -137,6 +137,22 @@ const AgeGate = ({ children, art, locale }: Props) => {
                       return;
                     }
 
+                    if (result === 'allowed') {
+                      /**
+                       * Clear the keyboard offset before the homepage enables
+                       * scroll snapping.
+                       */
+                      if (document.activeElement instanceof HTMLInputElement)
+                        document.activeElement.blur();
+
+                      if (
+                        path === `/${locale}/` &&
+                        (!window.location.hash ||
+                          window.location.hash === '#home')
+                      )
+                        window.scrollTo({ top: 0, behavior: 'instant' });
+                    }
+
                     setYear('');
                     setAccess(result);
                   }}
