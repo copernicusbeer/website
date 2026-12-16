@@ -16,7 +16,8 @@ const Quantity = ({ pack, value, setValue }: Props) => {
   const t = useTranslations('Order');
   const format = useFormatter();
   const currency = { style: 'currency', currency: 'EUR' } as const;
-  const label = pack.name + ' · ' + t(pack.unit);
+  const description = t(pack.id === 'zero' ? 'zeroBottles' : pack.unit);
+  const label = pack.name + ' · ' + description;
 
   return (
     <div
@@ -31,7 +32,7 @@ const Quantity = ({ pack, value, setValue }: Props) => {
         <span className="ml-2 inline-block text-base font-semibold tabular-nums">
           {format.number((pack.cents + pack.deposit) / 100, currency)}
         </span>
-        <span className="mt-1 block text-sm font-medium">{t(pack.unit)}</span>
+        <span className="mt-1 block text-sm font-medium">{description}</span>
         {pack.deposit > 0 && (
           <span className="block text-sm font-medium">
             {format.number(pack.cents / 100, currency)} +{' '}
