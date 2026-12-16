@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 
+import type chapters from '@/app/_landing/data/chapters';
 import storyStyles from '@/app/_landing/styles/storyStyles';
 import type LandingProps from '@/app/_landing/types/LandingProps';
 import Button from '@/app/_ui/components/Button/Button';
@@ -11,12 +12,19 @@ import twMerge from '@/app/_ui/utils/twMerge';
 import StoryScene from './StoryScene';
 
 type StoryChapterProps = LandingProps & {
-  id: 'story' | 'collective' | 'ipa' | 'label' | 'manifest';
+  id: (typeof chapters)[number];
 };
+
+const links = {
+  story: { path: 'about', label: 'Navigation.about' },
+  label: { path: 'qr', label: 'Navigation.contributions' },
+  manifest: { path: 'manifest', label: 'Navigation.manifest' }
+} as const;
 
 const StoryChapter = async (props: StoryChapterProps) => {
   const { id, locale } = props;
   const t = await getTranslations({ locale });
+  const link = id === 'collective' || id === 'ipa' ? null : links[id];
   const product = id === 'label' || id === 'ipa';
   const heading = twMerge(
     product ? 'text-[min(6vw,9vh)] text-cap' : 'text-[min(5.65vw,8.6vh)]',
@@ -63,18 +71,14 @@ const StoryChapter = async (props: StoryChapterProps) => {
         <Typography as="p" variant="bodySm" className={paragraph}>
           {t(`Chapters.${id}.body`)}
         </Typography>
-        {(id === 'label' || id === 'manifest') && (
+        {link && (
           <ExternalButton
             tone="scene"
             size="responsive"
             className="compact:mt-1.5 low:mt-0 low:text-xs"
-            href={`/${locale}/${id === 'label' ? 'qr' : 'manifest'}/`}
+            href={`/${locale}/${link.path}/`}
           >
-            {t(
-              id === 'label'
-                ? 'Navigation.contributions'
-                : 'Navigation.manifest'
-            )}
+            {t(link.label)}
           </ExternalButton>
         )}
         {id === 'ipa' && (

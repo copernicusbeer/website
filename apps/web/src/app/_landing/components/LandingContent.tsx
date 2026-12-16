@@ -1,3 +1,4 @@
+import chapters from '@/app/_landing/data/chapters';
 import type LandingProps from '@/app/_landing/types/LandingProps';
 import SiteHeader from '@/app/_ui/components/SiteHeader';
 
@@ -20,11 +21,9 @@ const LandingContent = ({
         <canvas aria-label={bottle} />
       </div>
       <Hero locale={locale} />
-      <StoryChapter locale={locale} id="story" />
-      <StoryChapter locale={locale} id="collective" />
-      <StoryChapter locale={locale} id="ipa" />
-      <StoryChapter locale={locale} id="label" />
-      <StoryChapter locale={locale} id="manifest" />
+      {chapters.map((id) => (
+        <StoryChapter key={id} locale={locale} id={id} />
+      ))}
       <Finale locale={locale} />
     </main>
   </>

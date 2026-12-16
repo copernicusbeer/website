@@ -1,5 +1,6 @@
 import { cancelFrame, frame } from 'motion';
 
+import chapters from '@/app/_landing/data/chapters';
 import watchProductScroll from '@/app/_product/animation/watchProductScroll';
 import type makeBottle from '@/app/_product/graphics/makeBottle';
 import labelPosition from '@/app/_product/utils/labelPosition';
@@ -19,6 +20,12 @@ import storyProgress from './storyProgress';
  * @returns Cleanup for the React effect.
  */
 const mountStory = () => {
+  const ipa = chapters.indexOf('ipa') + 1;
+  const label = chapters.indexOf('label') + 1;
+  const collective = chapters.indexOf('collective') + 1;
+  const story = chapters.indexOf('story') + 1;
+  const manifest = chapters.indexOf('manifest') + 1;
+  const finale = chapters.length + 1;
   const controller = new AbortController();
   const { signal } = controller;
   let position = window.scrollY;
@@ -173,41 +180,46 @@ const mountStory = () => {
     });
 
     const motion = reduced.matches ? Math.round(phase) : phase;
-    const nightIn = smooth((motion - 0.27) / 0.43);
-    const dark = nightIn * (1 - smooth((motion - 1.51) / 0.35));
-    const brewery =
-      smooth((motion - 1.5) / 0.43) * (1 - smooth((motion - 2.25) / 0.4));
-
-    const manifesto = 1 - smooth((Math.abs(motion - 5) - 0.26) / 0.45);
+    const brewery = 1 - smooth((Math.abs(motion - collective) - 0.25) / 0.4);
+    const dark = 1 - smooth((Math.abs(motion - story) - 0.25) / 0.4);
+    const manifesto = 1 - smooth((Math.abs(motion - manifest) - 0.26) / 0.45);
+    const nightIn = smooth((motion - story + 0.76) / 0.52);
     night.style.opacity = String(
-      nightIn * (1 - smooth((motion - 1.94) / 0.24)) + manifesto
+      nightIn * (1 - smooth((motion - manifest - 0.26) / 0.45))
     );
 
     if (manifesto)
-      orbit.style.rotate = reduced.matches ? '0deg' : `${(motion - 5) * 55}deg`;
+      orbit.style.rotate = reduced.matches
+        ? '0deg'
+        : `${(motion - manifest) * 55}deg`;
     document.body.classList.toggle(
       'dark',
-      (motion >= 0.5 && motion < 2.5) || manifesto > 0.5
+      motion >= story - 0.5 && motion < manifest + 0.5
     );
     const scene = (n: number) =>
       1 - smooth((Math.abs(motion - n) - 0.15) / 0.75);
 
-    const end = scene(6);
-    const focus = scene(4);
+    const end = scene(finale);
+    const focus = scene(label);
     const a = frames[i],
       b = frames[Math.min(i + 1, frames.length - 1)];
 
     const t = reduced.matches
       ? Math.round(phase - i)
-      : smooth((phase - i - 0.105) / (i === 5 ? 0.67 : 0.79));
+      : smooth((phase - i - 0.105) / (i === manifest ? 0.67 : 0.79));
 
-    const arc = Math.sin(t * Math.PI);
+    const arc = i === story || i === manifest ? 0 : Math.sin(t * Math.PI);
+    const storyScale =
+      i === story ? 1 - smooth((motion - story - 0.1) / 0.56) : 1;
     const [x, y, base, pose, turn] = a.map((v, k) => v + (b[k] - v) * t);
-    const labelWeight = i === 3 ? t : i === 4 ? 1 - t : 0;
-    const labelTurn = reduced.matches ? 0 : labelWeight * (motion - 4) * 0.35;
+    const labelWeight = i === label - 1 ? t : i === label ? 1 - t : 0;
+    const labelTurn = reduced.matches
+      ? 0
+      : labelWeight * (motion - label) * 0.35;
     const tilt = pose + arrive.tilt + 0.008 * sweep;
     const drift = base * (0.005 * bob + arrive.lift);
-    const size = base * (arrive.scale + 0.026 * arc),
+    const fullSize = base * (arrive.scale + 0.026 * arc);
+    const size = fullSize * storyScale,
       lift = y * h + drift + arc * h * (i === 0 ? -0.008 : 0.019),
       offset = x * w;
 
@@ -220,7 +232,9 @@ const mountStory = () => {
     }
 
     const canSpin =
-      phase < 1.38 && arc < 0.32 && !document.body.classList.contains('static');
+      (phase < 0.38 || Math.abs(phase - story) < 0.38) &&
+      arc < 0.32 &&
+      !document.body.classList.contains('static');
 
     spin.hidden = !canSpin;
 
@@ -237,12 +251,12 @@ const mountStory = () => {
       )
     );
 
-    const trigger = phase >= 5.79;
+    const trigger = phase >= finale - 0.21;
     const duration = 16;
 
     if (reduced.matches) pop = trigger ? 4 : 0;
     else if (!trigger)
-      pop = Math.min(pop, duration * smooth((phase - 5.62) / 0.17));
+      pop = Math.min(pop, duration * smooth((phase - finale + 0.38) / 0.17));
     else if (pop < duration) {
       if (!movingFooter || pop < 1) pop = Math.min(duration, pop + dt);
       refresh();
@@ -250,11 +264,12 @@ const mountStory = () => {
 
     const open = Math.min(1, pop / 0.84);
     const overflow = Math.max(0, pop - 0.15);
-    const scale = Math.min(
-      size * (m ? 1.06 : 1.142) + scene(0) * w * 0.27,
+    const orbitSize = Math.min(
+      fullSize * (m ? 1.06 : 1.142) + scene(0) * w * 0.27,
       Math.min(cx, w - cx) * 2.16
     );
 
+    const scale = orbitSize * storyScale;
     const angle = -0.115 + 0.012 * sweep + 0.36 * Math.sin(motion * 1.86);
     const orbitY =
       cy -
@@ -262,12 +277,14 @@ const mountStory = () => {
       (0.124 * scale) / Math.cos(angle);
 
     const serve = smooth((open - 0.15) / 0.84);
-    const showcase = scene(3);
-    const canPhase = motion - 3;
+    const showcase = scene(ipa);
+    const canPhase = motion - ipa;
     const canAmount = 1 - smooth((Math.abs(canPhase) - 0.15) / 0.41);
-    const beerSize = frames[3][2];
-    const canX = frames[3][0] * w + beerSize * (0.234 + 0.22 * (1 - canAmount));
-    const canY = frames[3][1] * h - beerSize * (0.249 + 0.15 * (1 - canAmount));
+    const beerSize = frames[ipa][2];
+    const canX =
+      frames[ipa][0] * w + beerSize * (0.234 + 0.22 * (1 - canAmount));
+    const canY =
+      frames[ipa][1] * h - beerSize * (0.249 + 0.15 * (1 - canAmount));
     const canHeight = beerSize * 0.516 * canAmount;
     document.body.classList.toggle('showcase', showcase > 0.5);
     placeShadow(
@@ -287,9 +304,11 @@ const mountStory = () => {
       (1 - brewery);
 
     const bottleOpacity =
-      fade *
-      (1 - smooth(manifesto * 1.5)) *
-      (1 - smooth((brewery - 0.38) / 0.52));
+      motion >= collective && motion <= manifest
+        ? 0
+        : fade *
+          (1 - smooth(manifesto * 1.5)) *
+          (1 - smooth((brewery - 0.38) / 0.52));
 
     const product = artworkReady ? canvas : still;
     product.style.opacity = String(bottleOpacity);
@@ -309,7 +328,7 @@ const mountStory = () => {
       end
     );
 
-    const orbitOpacity = 1 - smooth((motion - 1.22) / 0.4);
+    const orbitOpacity = Math.max(1 - smooth((motion - 0.22) / 0.4), dark);
     for (const track of tracks) {
       if (!orbitOpacity && track.style.opacity === '0') continue;
       track.style.transform = `translate3d(${cx}px,${orbitY}px,0) translate(-50%,-50%) rotate(${angle}rad) scale(${scale / 500})`;
@@ -317,11 +336,11 @@ const mountStory = () => {
     }
 
     const theta = (m ? 2.36 : 2.94) - motion * 0.49 - clock * 0.096;
-    if (orbitOpacity) hero.orbit(theta, scale, fade);
+    if (orbitOpacity) hero.orbit(theta, orbitSize, fade);
     placeShadow(
       '#shadow',
       cx + Math.sin(tilt) * size * 0.42,
-      cy + drift + base * (0.54 - 0.047 * end - 0.045 * showcase),
+      cy + drift + base * storyScale * (0.54 - 0.047 * end - 0.045 * showcase),
       size * (0.46 - 0.11 * end - 0.098 * showcase + bob * 0.012),
       size * (0.06 - 0.031 * end - 0.026 * showcase),
       (visibility + showcase * 1.68) *

@@ -27,37 +27,37 @@
     "beer": "IPA · 33 cl · 5.5%"
   },
   "Chapters": {
-    "story": {
-      "eyebrow": "01 / Our story",
-      "heading": "Can beer",
-      "continuation": "change the world?",
-      "body": "When we brewed our first beer in Amsterdam, we wanted to try something. What happens when you run a beer brand together?"
-    },
-    "collective": {
-      "eyebrow": "02 / The owners",
-      "heading": "Owned by",
-      "continuation": "all 24 of us.",
-      "body": "We share the brand and the recipe. Any of us can take that recipe to a local brewer. When we brew together, we decide what goes on the label, how much a bottle costs and where the money goes."
-    },
     "ipa": {
-      "eyebrow": "03 / Our beer",
-      "heading": "Meet",
-      "continuation": "our IPA.",
+      "eyebrow": "01 / Our beer",
+      "heading": "Our",
+      "continuation": "IPA.",
       "specification": "Copernicus IPA · 33 cl · 5.5% vol.",
       "action": "See all beers",
-      "body": "Our IPA is pale, with a floral aroma and a gentle bitterness. Available in bottles and cans."
+      "body": "Our IPA is pale, with a floral aroma and a gently bitter finish. It comes in bottles and cans. Take a closer look and you might notice something about the label."
     },
     "label": {
-      "eyebrow": "04 / The label",
+      "eyebrow": "02 / The label",
       "heading": "Why 24",
       "continuation": "QR codes?",
-      "body": "Each of us has a QR code on the label with a question, an idea or a story to share. Try scanning one next time you’re having a beer with friends."
+      "body": "Because there are 24 of us. Each owner has a spot on the label. Scan a code and you’ll find a question, an idea or a story from one of us. Something to talk about over a beer."
+    },
+    "story": {
+      "eyebrow": "03 / Our story",
+      "heading": "It started",
+      "continuation": "with 21 litres.",
+      "body": "Hans brewed our first IPA in Amsterdam. Around that time, we started wondering why a beer brand should revolve around one owner. That’s how Copernicus Beer came about. All 24 of us own it together."
+    },
+    "collective": {
+      "eyebrow": "04 / The owners",
+      "heading": "Who gets",
+      "continuation": "to brew?",
+      "body": "Any of us. We share the brand and the recipe, so each of us can take the recipe to a local brewer and have a batch made. Sometimes we go it alone, sometimes a few of us team up. Together we decide what to charge and how to split the proceeds."
     },
     "manifest": {
       "eyebrow": "05 / Our manifesto",
-      "heading": "Who owns",
-      "continuation": "the world?",
-      "body": "We think sharing ownership can help spread money and power more fairly. With Copernicus Beer, we’re putting that idea to the test."
+      "heading": "Can beer",
+      "continuation": "change the world?",
+      "body": "Every euro you spend helps shape the world around you. What if more people owned a share of the brands they use every day? Could we spread money and power more fairly that way? We started Copernicus Beer to find out."
     }
   },
   "Drink": {
@@ -78,7 +78,7 @@
     "title": "Our beers",
     "summary": "Explore our IPA in bottles and cans, our 0.0 and our anniversary beer, Devil’s Share.",
     "ipa": "Bottle & can",
-    "taste": "This is the beer we started with. We brewed just 20 litres in our first batch in Amsterdam. It’s a pale IPA with a floral aroma and a gently bitter finish.",
+    "taste": "This is the beer we started with. We brewed just 21 litres in our first batch in Amsterdam. It’s a pale IPA with a floral aroma and a gently bitter finish.",
     "reviews": "Untappd",
     "image": "Copernicus IPA in an amber bottle and a white can",
     "zero": "We based our 0.0 on our IPA recipe. It has the same floral aroma and gentle bitterness, with less than 0.5% alcohol.",
@@ -257,10 +257,10 @@
     "solo": "You and the brewer agree on how much to brew and when.",
     "progress": "{batch} batches",
     "total": "litres of beer",
-    "milestone": "Our first batch was 20 litres. We’ve brewed {litres, number} litres across {batch} batches.",
+    "milestone": "Our first batch was 21 litres. We’ve brewed {litres, number} litres across {batch} batches.",
     "brew": "How it",
     "recipe": "started",
-    "batch": "Our first batch was just 20 litres. We asked a brewery to make the second batch. The IPA sold out in a few weeks.",
+    "batch": "Our first batch was just 21 litres. We asked a brewery to make the second batch. The IPA sold out in a few weeks.",
     "can": "We canned our IPA for the first time with batch five.",
     "today": "For our anniversary we made a barrel-aged barley wine with The Devil’s Share. For batch twelve we brewed our 0.0.",
     "network": "What’s on your mind?",

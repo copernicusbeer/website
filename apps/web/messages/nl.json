@@ -19,7 +19,7 @@
     "label": "Het etiket",
     "main": "Hoofdnavigatie",
     "manifest": "Lees ons manifest",
-    "contributions": "Bekijk de 24 bijdragen"
+    "contributions": "Ontdek de 24 bijdragen"
   },
   "Hero": {
     "brand": "Eén biermerk.",
@@ -27,37 +27,37 @@
     "beer": "IPA · 33 cl · 5,5%"
   },
   "Chapters": {
-    "story": {
-      "eyebrow": "01 / Ons verhaal",
-      "heading": "Kan bier",
-      "continuation": "de wereld veranderen?",
-      "body": "Toen we in Amsterdam ons eerste bier brouwden, wilden we iets uitproberen. Wat gebeurt er als je samen een biermerk runt?"
-    },
-    "collective": {
-      "eyebrow": "02 / De eigenaren",
-      "heading": "Van ons",
-      "continuation": "alle 24.",
-      "body": "Het merk en het recept zijn van ons samen. Ieder van ons kan met dat recept naar een brouwer in de buurt. Als we samen brouwen, beslissen we ook samen wat er op het etiket komt, wat een flesje kost en wat we met de opbrengst doen."
-    },
     "ipa": {
-      "eyebrow": "03 / Ons bier",
-      "heading": "Dit is",
-      "continuation": "onze IPA.",
+      "eyebrow": "01 / Ons bier",
+      "heading": "Onze",
+      "continuation": "IPA.",
       "specification": "Copernicus IPA · 33 cl · 5,5% vol.",
       "action": "Bekijk alle bieren",
-      "body": "Onze IPA is licht van kleur, met een bloemige geur en een zacht bittertje. Verkrijgbaar in flesjes en blikjes."
+      "body": "Onze IPA is licht van kleur, ruikt naar bloemen en heeft een zacht bittertje in de afdronk. Je vindt ’m in flesjes en blikjes. En als je goed kijkt, valt je misschien iets op aan het etiket."
     },
     "label": {
-      "eyebrow": "04 / Het etiket",
+      "eyebrow": "02 / Het etiket",
       "heading": "Waarom 24",
       "continuation": "QR-codes?",
-      "body": "Iedere eigenaar heeft een eigen QR-code op het etiket. Achter elke code zit een vraag, een idee of een verhaal. Scan er eens eentje als je met vrienden aan tafel zit."
+      "body": "Omdat we 24 eigenaren hebben. Ieder van ons heeft een eigen plek op het etiket. Scan een code en je vindt een vraag, een idee of een verhaal van een van ons. Iets om samen over te praten terwijl je je biertje drinkt."
+    },
+    "story": {
+      "eyebrow": "03 / Ons verhaal",
+      "heading": "Het begon",
+      "continuation": "met 21 liter.",
+      "body": "Hans brouwde onze eerste IPA in Amsterdam. Ondertussen vroegen we ons af waarom een biermerk eigenlijk om één eigenaar zou moeten draaien. Zo ontstond Copernicus Beer, een biermerk dat we met z’n 24’en delen."
+    },
+    "collective": {
+      "eyebrow": "04 / De eigenaren",
+      "heading": "Wie mag er",
+      "continuation": "brouwen?",
+      "body": "Iedereen die mede-eigenaar is. We delen het merk en het recept, dus ieder van ons kan naar een brouwer in de buurt om een eigen batch te laten maken. Soms doen we dat alleen, soms met een paar anderen. Over de prijs en de verdeling van de opbrengst beslissen we samen."
     },
     "manifest": {
       "eyebrow": "05 / Ons manifest",
-      "heading": "Van wie is",
-      "continuation": "de wereld?",
-      "body": "Wij denken dat we geld en macht eerlijker kunnen verdelen als meer mensen samen eigenaar zijn. Met Copernicus Beer proberen we uit hoe dat werkt."
+      "heading": "Kan bier",
+      "continuation": "de wereld veranderen?",
+      "body": "Met elke euro die je uitgeeft, bepaal je een beetje hoe de wereld eruitziet. Wat als meer mensen eigenaar waren van de merken die ze dagelijks gebruiken? Zouden we geld en macht dan eerlijker kunnen verdelen? Met Copernicus Beer proberen we dat uit."
     }
   },
   "Drink": {
@@ -78,7 +78,7 @@
     "title": "Onze bieren",
     "summary": "Ontdek onze IPA in flesjes en blikjes, onze 0.0 en ons jubileumbier Devil’s Share.",
     "ipa": "Flesje & blikje",
-    "taste": "Met deze IPA begon het allemaal. Onze eerste batch in Amsterdam was maar 20 liter. Het is een lichtgekleurd bier met een bloemige geur en een zacht bittertje in de afdronk.",
+    "taste": "Met deze IPA begon het allemaal. Onze eerste batch in Amsterdam was maar 21 liter. Het is een lichtgekleurd bier met een bloemige geur en een zacht bittertje in de afdronk.",
     "reviews": "Untappd",
     "image": "Copernicus IPA in een bruin flesje en een wit blikje",
     "zero": "Onze 0.0 is gebaseerd op het recept van onze IPA. Je herkent de bloemige geur en het zachte bittertje, met minder dan 0,5% alcohol.",
@@ -257,10 +257,10 @@
     "solo": "Samen met de brouwer spreek je af wanneer en hoeveel je brouwt.",
     "progress": "{batch} batches",
     "total": "liter bier",
-    "milestone": "Onze eerste batch was 20 liter. In {batch} batches hebben we {litres, number} liter gebrouwen.",
+    "milestone": "Onze eerste batch was 21 liter. In {batch} batches hebben we {litres, number} liter gebrouwen.",
     "brew": "Hoe het",
     "recipe": "begon",
-    "batch": "Onze eerste batch was maar 20 liter. Voor de tweede schakelden we een brouwerij in. Binnen een paar weken was de IPA op.",
+    "batch": "Onze eerste batch was maar 21 liter. Voor de tweede schakelden we een brouwerij in. Binnen een paar weken was de IPA op.",
     "can": "Bij de vijfde batch ging onze IPA voor het eerst in blik.",
     "today": "Voor ons jubileum maakten we samen met The Devil’s Share een vatgerijpte barley wine. En voor batch twaalf brouwden we onze 0.0.",
     "network": "Waar praten we over?",
