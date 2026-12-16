@@ -20,8 +20,8 @@ const towns: Town[] = [
   {
     name: 'Amsterdam',
     streets: [
-      ['Prinsengracht', 65, 55, -61],
-      ['Tuinstraat', 30, 76, -19]
+      ['Nassaukade', 40, 53, 76],
+      ['Prins Hendrikkade', 74, 46, 42]
     ],
     x: 40.62,
     y: 42.24,
@@ -30,8 +30,15 @@ const towns: Town[] = [
         name: 'R. de Rosa',
         address: 'Boomstraat 41, 1015 LB',
         website: 'https://rderosa.bar/',
-        x: 50,
-        y: 50
+        x: 49.16,
+        y: 36.7
+      },
+      {
+        name: 'MINA Gallery',
+        address: 'Weteringschans 69, 1017 RX',
+        website: 'https://minagallery.nl/',
+        x: 50.84,
+        y: 68.67
       }
     ]
   },
