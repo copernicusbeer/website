@@ -7,7 +7,7 @@
     "VERCEL_PROJECT_PRODUCTION_URL",
     "VERCEL_URL"
   ],
-  "globalDependencies": [".oxlintrc.json", ".oxfmtrc.json"],
+  "globalDependencies": [".node-version", ".oxlintrc.json", ".oxfmtrc.json"],
   "tasks": {
     "build": {
       "dependsOn": ["^build", "typecheck"],
